@@ -22,6 +22,15 @@
 - [`/forum`](https://www.worldcubeassociation.org/forum) - [phpBB forum](https://www.worldcubeassociation.org/forum/)
   - Access determined and primarily maintained by Gael.
 - [`/regulations`](https://www.worldcubeassociation.org/regulations) - [Regulations](https://www.worldcubeassociation.org/regulations/), [build script](https://github.com/cubing/wca-documents-extra) and [content](https://github.com/cubing/wca-documents) ([translations](https://github.com/cubing/wca-documents-translations)) are maintained separately.
+  - [`/regulations`](https://www.worldcubeassociation.org/regulations)
+  - [`/regulations/wca-regulations-and-guidelines.pdf`](https://www.worldcubeassociation.org/regulations/wca-regulations-and-guidelines.pdf) (PDF)
+  - [`/regulations/guidelines.html`](https://www.worldcubeassociation.org/regulations/guidelines.html)
+  - [`/regulations/scrambles/`](https://www.worldcubeassociation.org/regulations/scrambles/)
+  - [`/regulations/history/`](https://www.worldcubeassociation.org/regulations/history/)
+    - Old Regulations
+    - Old changelogs
+  - [`/regulations/translations/`](https://www.worldcubeassociation.org/regulations/translations/)
+    - Translations within subdirectories (contains Regulations, Guidelines, PDF, and CSS+logo)
 
 ## Backups
 

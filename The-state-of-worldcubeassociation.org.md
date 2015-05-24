@@ -6,8 +6,7 @@
   - Basic [API](https://www.worldcubeassociation.org/api/) for TNoodle.
 - `/results/*` - [Legacy PHP codebase](https://github.com/cubing/wca-website-php) which hosts the [results administration panels](https://www.worldcubeassociation.org/results/admin/). Access is enforced by Nginx through our [Rails api](https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53).
   - [`/results/admin`](https://www.worldcubeassociation.org/admin)
-    - [`/results/admin/phpMyAdmin`](
-  - [phpMyAdmin](https://www.worldcubeassociation.org/results/admin/phpMyAdmin/).
+    - [`/results/admin/phpMyAdmin`](https://www.worldcubeassociation.org/results/admin/phpMyAdmin/).
   - [`/results`](https://www.worldcubeassociation.org/results)
   - [`/results/events.php`](https://www.worldcubeassociation.org/results/events.php) ("Rankings")
   - [`/results/regions.php`](https://www.worldcubeassociation.org/results/regions.php) ("Records")

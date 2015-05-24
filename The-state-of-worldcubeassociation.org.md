@@ -25,6 +25,4 @@ Code:
 
 ## Payments
 
-- DNS is hosted by Google Domains.
-- Hosting is Digital Ocean.
-- HTTPS certificate: Lucas buys and uploads to server.
+- See [worldcubeassociation.org secrets Google Doc](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY)

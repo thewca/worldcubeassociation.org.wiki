@@ -4,7 +4,7 @@
   - User account system (with OAuth!)
   - Homepage with posts.
   - Basic [API](https://www.worldcubeassociation.org/api/) for TNoodle.
-- [Legacy PHP codebase](https://github.com/cubing/wca-website-php) which hosts the [results administration panels](https://www.worldcubeassociation.org/results/admin/). Access is enforced by Nginx through our [Rails api].(https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53)
+- [Legacy PHP codebase](https://github.com/cubing/wca-website-php) which hosts the [results administration panels](https://www.worldcubeassociation.org/results/admin/). Access is enforced by Nginx through our [Rails api](https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53).
   - [phpMyAdmin](https://www.worldcubeassociation.org/results/admin/phpMyAdmin/).
 - [phpBB forum](https://www.worldcubeassociation.org/forum/)
   - Access determined and primarily maintained by Gael.

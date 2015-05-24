@@ -25,4 +25,4 @@ Code:
 
 ## Payments
 
-- See [worldcubeassociation.org secrets Google Doc](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY)
+- See [worldcubeassociation.org secrets](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY)

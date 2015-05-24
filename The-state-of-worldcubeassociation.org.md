@@ -6,6 +6,19 @@
   - Basic [API](https://www.worldcubeassociation.org/api/) for TNoodle.
 - `/results/*` - [Legacy PHP codebase](https://github.com/cubing/wca-website-php) which hosts the [results administration panels](https://www.worldcubeassociation.org/results/admin/). Access is enforced by Nginx through our [Rails api](https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53).
   - [phpMyAdmin](https://www.worldcubeassociation.org/results/admin/phpMyAdmin/).
+  - [`/admin`](https://www.worldcubeassociation.org/admin)
+  - [`/results`](https://www.worldcubeassociation.org/results)
+  - [`/results/events.php`](https://www.worldcubeassociation.org/results/events.php) ("Rankings")
+  - [`/results/regions.php`](https://www.worldcubeassociation.org/results/regions.php) ("Records")
+  - [`/results/competitions.php`](https://www.worldcubeassociation.org/results/competitions.php)
+  - [`/results/persons.php`](https://www.worldcubeassociation.org/results/persons.php)
+    - [`/results/person_set.php`](https://www.worldcubeassociation.org/results/person_set.php) (Image Submission)
+  - [`/results/media.php`](https://www.worldcubeassociation.org/results/media.php)
+    - [`/results/media_insertion.php`](https://www.worldcubeassociation.org/results/media_insertion.php)
+  - [`/results/statistics.php`](https://www.worldcubeassociation.org/results/statistics.php)
+  - [`/results/misc.php`](https://www.worldcubeassociation.org/results/misc.php)
+    - Various long-form statistics.
+    - [`/results/misc/export.html`](https://www.worldcubeassociation.org/results/misc/export.html)
 - `/forum/*` - [phpBB forum](https://www.worldcubeassociation.org/forum/)
   - Access determined and primarily maintained by Gael.
 - `/regulations/*` - [Regulations](https://www.worldcubeassociation.org/regulations/), [build script](https://github.com/cubing/wca-documents-extra) and [content](https://github.com/cubing/wca-documents) ([translations](https://github.com/cubing/wca-documents-translations)) are maintained separately.

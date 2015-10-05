@@ -17,7 +17,7 @@ Where each Person object is structured as:
   "name":"Example Person",
  *"wcaId":"2013PERS01",    // recommended but not required
   "countryId":"US",        // Country codes must follow ISO 3166-1-alpha-2 codes
-  "gender":"m|f|o",        // O is for other
+  "gender":"m|f|o",        // o is for other
   "dob":"YYYY-MM-DD"       // ISO 8601 Date
 }
 ```

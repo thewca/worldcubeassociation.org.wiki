@@ -3,11 +3,11 @@
 - [New Rails codebase](https://github.com/cubing/worldcubeassociation.org/tree/master/WcaOnRails)
   - User account system (with OAuth!)
   - Homepage with posts.
-  - Basic [API](https://www.worldcubeassociation.org/api/) for TNoodle.
-- [`/results/`](https://www.worldcubeassociation.org/results) - [Legacy PHP codebase](https://github.com/cubing/wca-website-php)
-  - [`/results/admin`](https://www.worldcubeassociation.org/admin) - Results administration panels. Access is enforced by Nginx through our [Rails api](https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53).
+  - Basic [API](https://www.worldcubeassociation.org/api/) for TNoodle and CCM.
+- [`/results/`](https://www.worldcubeassociation.org/results/) - [Legacy PHP codebase](https://github.com/cubing/worldcubeassociation.org/tree/master/webroot/results)
+  - [`/results/admin/`](https://www.worldcubeassociation.org/results/admin/) - Results administration panels. Access is enforced by Nginx through our [Rails api](https://github.com/cubing/worldcubeassociation.org/blob/7ad2cc53a14e0da10a39f215aabecc98c5bcd85a/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L53).
     - [`/results/admin/phpMyAdmin`](https://www.worldcubeassociation.org/results/admin/phpMyAdmin/)
-  - [`/results`](https://www.worldcubeassociation.org/results)
+  - [`/results/`](https://www.worldcubeassociation.org/results/)
   - [`/results/events.php`](https://www.worldcubeassociation.org/results/events.php) ("Rankings")
   - [`/results/regions.php`](https://www.worldcubeassociation.org/results/regions.php) ("Records")
   - [`/results/competitions.php`](https://www.worldcubeassociation.org/results/competitions.php)
@@ -34,16 +34,7 @@
 
 ## Backups
 
-- Lucas backs up to his personal computer every week or so (which is then saved to additional backups on his external hard drive and the cloud). Includes database dumps.
-
-Code:
-
-    BACKUP_MAIN_DIR="${HOME}/Backups/rsync/"
-    MYSQL_BACKUP_PASSWORD=$(security find-generic-password -ga backup_wca 2>&1 >/dev/null | ruby -e 'print $1 if STDIN.gets =~ /^password: "(.*)"$/') # OSX Keychain
-    ssh cubing@james-smith.dreamhost.com "mysqldump -u backup_wca -h mysql.worldcubeassociation.org -p$MYSQL_BACKUP_PASSWORD -P 3306 cubing_results | gzip -c" > "${BACKUP_MAIN_DIR}/db/wca/cubing_results.gz"
-    ssh cubing@james-smith.dreamhost.com "mysqldump -u backup_wca -h mysql.worldcubeassociation.org -p$MYSQL_BACKUP_PASSWORD -P 3306 cubing_cms | gzip -c" > "${BACKUP_MAIN_DIR}/db/wca/cubing_cms.gz"
-    ssh cubing@james-smith.dreamhost.com "mysqldump -u backup_wca -h mysql.worldcubeassociation.org -p$MYSQL_BACKUP_PASSWORD -P 3306 cubing_phpbb | gzip -c" > "${BACKUP_MAIN_DIR}/db/wca/cubing_phpbb.gz"
-- Dreamhost also does something with files. Maybe. Don't rely on it. Daily MySQL backups are available from the past week.
+We use the excellent Tarsnap for backups. See [Chef recipe](https://github.com/cubing/worldcubeassociation.org/blob/master/chef/site-cookbooks/wca/recipes/backup.rb)
 
 ## Payments
 

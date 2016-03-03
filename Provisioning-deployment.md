@@ -1,0 +1,1 @@
+`~/worldcubeassociation.org @production> RAILS_ENV=production bin/rake db:migrate`

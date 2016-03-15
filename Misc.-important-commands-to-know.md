@@ -12,3 +12,5 @@ RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted
 RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing bundle exec rake db:migrate
 RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing bundle exec rake db:migrate:status
 ```
+
+Passwords for all WCA accounts is "wca"

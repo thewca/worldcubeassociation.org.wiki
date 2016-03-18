@@ -32,4 +32,4 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 
 ## How to use response_type "token"
 
-This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret.
+This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret. Until we write this up in more detail, you will have to deduce how it works from our [test](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51).

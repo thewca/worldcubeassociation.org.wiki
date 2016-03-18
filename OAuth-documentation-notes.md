@@ -2,18 +2,32 @@
 
 NOTE: This is just a writeup of the very simple "can authenticate with grant_type authorization" test in [spec/requests/oauth/oauth_spec.rb](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L42). Included throughout are links to the relevant parts of the test.
 
-1. First, you need to create an OAuth application [here](https://www.worldcubeassociation.org/oauth/applications/new)
+1. First, create an OAuth application ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L19-L21)) [here](https://www.worldcubeassociation.org/oauth/applications/new).
 
-2. Then, click the Authorize button for that new application:
+2. Then, click the Authorize button ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L22-L27)) for that new application:
 
 ![Authorize button](http://i.imgur.com/p6r5peC.png)
 
-3. That should should take you to a url like `https://www.worldcubeassociation.org/oauth/authorize?client_id=...&redirect_uri=...&response_type=code&scope=>`, where you can approve the appliction:
+3. That should should take you to a url like `https://www.worldcubeassociation.org/oauth/authorize?client_id=...&redirect_uri=...&response_type=code&scope=>`, where you can approve the appliction ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L29-L35)):
 
 ![Authorize popup](http://i.imgur.com/DskjdYp.png)
 
-4. After you click the green button, you'll be redirected to your redirect url. If you're not running a server yet, you'll be able to just copy that url to extract your "authorization code":
+4. After you click the green button, you'll be redirected to your redirect url. If you set your redirect url to `urn:ietf:wg:oauth:2.0:oob`, you'll be redirected back to the WCA website, and it will be very easy to see your authorization code ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L37-L38)):
 
-![Success redirect URL](http://i.imgur.com/W5LBBBr.png)
+![Success redirect URL](http://i.imgur.com/nGGQON7.png)
+
+5. Next, you must convert the authorization code you got in step 4 into an access token ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L40-L47))
+
+```bash
+~ @kaladin> curl -X POST -F grant_type=authorization_code -F client_id=<APPLICATION_ID> -F client_secret=<SECRET> -F code=<CODE> -F redirect_uri=urn:ietf:wg:oauth:2.0:oob https://www.worldcubeassociation.org/oauth/token
+{"access_token":"<ACCESS_TOKEN>","token_type":"bearer","expires_in":7200,"scope":"public","created_at":1458343262}~ @kaladin> 
+```
+
+6. Lastly, try hitting the `/me` route with your new access token! ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L76))
+
+```bash
+~ @kaladin> curl -H "Authorization: Bearer dfd52608e547abb7d44b209a01ec6f3983494dae25be333b05646361a79632b9" https://www.worldcubeassociation.org/api/v0/me
+{"me":{"class":"user","url":"/results/p.php?i=2005FLEI01","id":8,"wca_id":"2005FLEI01","name":"Jeremy Fleischman","gender":"m","country_iso2":"US","created_at":"2010-12-29T22:25:01.000Z","updated_at":"2016-03-17T13:10:02.000Z","avatar":{"url":"https://d1qsrrpnlo9sni.cloudfront.net/uploads/user/avatar/2005FLEI01/1441167621.jpg","thumb_url":"https://d1qsrrpnlo9sni.cloudfront.net/uploads/user/avatar/2005FLEI01/1441167621_thumb.jpg","is_default":false}}}~ 
+```
 
 ## How to use response_type "token"

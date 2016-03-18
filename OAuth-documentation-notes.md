@@ -1,5 +1,7 @@
 ## How to use response_type "code" (preferred method)
 
+NOTE: If you choose to use a scope other than empty string, be sure to include "public" as one of your scopes.
+
 NOTE: This is just a writeup of the very simple "can authenticate with grant_type authorization" test in [spec/requests/oauth/oauth_spec.rb](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L42). Included throughout are links to the relevant parts of the test.
 
 1. First, create an OAuth application ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L19-L21)) [here](https://www.worldcubeassociation.org/oauth/applications/new).

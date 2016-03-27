@@ -25,6 +25,8 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 {"access_token":"<ACCESS_TOKEN>","token_type":"bearer","expires_in":7200,"scope":"public","created_at":1458343262}~ @kaladin> 
 ```
 
+NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
+
 6) Lastly, try hitting the `/me` route with your new access token! ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L76))
 
 ```bash

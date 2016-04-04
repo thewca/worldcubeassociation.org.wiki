@@ -63,16 +63,17 @@ RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted
 ### Running tests and filling the database
 
 Wonder if you changes will pass the travis build ?
-Go to the application directory and run the testsuite yourself using :
+
+Go to the application directory and set up a test database:
 
 ```
-RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing bundle exec rspec
+RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing_test bundle exec rake db:reset
 ```
 
-Please note this will empty the database, you can fill it again using :
+Then go to the application directory and run the testsuite yourself using :
 
 ```
-RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing bundle exec rake db:reset
+RACK_ENV=development DATABASE_URL=mysql2://root:pentagon-pouncing-flared-trusted@localhost/cubing_test bundle exec rspec
 ```
 
 ### Looking up routes

@@ -1,0 +1,3 @@
+1. Add them to the Software Team on the WCA website: <https://www.worldcubeassociation.org/teams/2/edit>
+2. Add them to the wca-admin@googlegroups.com Google Group: <https://groups.google.com/forum/#!forum/wca-admin>
+3. Add them to the WCA Software Team GitHub team: <https://github.com/orgs/cubing/teams/wca-software-team>

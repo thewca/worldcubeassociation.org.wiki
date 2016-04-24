@@ -1,16 +1,24 @@
 TODO - amazon settings/screenshots?
 
 (from README.md)
+```
 time ssh -A user@example.com 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
+```
 
 (from crontab -l)
+```
 ~/worldcubeassociation.org/WcaOnRails @production> /home/cubing/worldcubeassociation.org/scripts/db.sh dump /home/cubing/worldcubeassociation.org/secrets/wca_db
+```
 
 (from wca-bootstrap.sh)
+```
 rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcubeassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
+```
 
 Import that freshly rsynced database dump
+```
 ~ @production> /home/cubing/worldcubeassociation.org/scripts/db.sh drop_and_import /home/cubing/worldcubeassociation.org/secrets/wca_db/
+```
 
 
 # Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the production server
@@ -27,5 +35,5 @@ server {
 }
 ```
 
-TODO - put old db in read only mode?
-TODO - disable cron jobs on old server (`crontab -e`)
+- TODO - put old db in read only mode?
+- TODO - disable cron jobs on old server (`crontab -e`)

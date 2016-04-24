@@ -14,6 +14,7 @@ Import that freshly rsynced database dump
 
 
 # Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the production server
+```
 server {
   server_name www.worldcubeassociation.org localhost;
 
@@ -24,3 +25,4 @@ server {
     proxy_pass https://54.213.214.117;
   }
 }
+```

@@ -26,3 +26,6 @@ server {
   }
 }
 ```
+
+TODO - put old db in read only mode?
+TODO - disable cron jobs on old server (`crontab -e`)

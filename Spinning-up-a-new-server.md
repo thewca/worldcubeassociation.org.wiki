@@ -22,6 +22,7 @@ Import that freshly rsynced database dump
 
 
 # Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the production server
+TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for admin scripts.
 ```
 server {
   server_name www.worldcubeassociation.org localhost;

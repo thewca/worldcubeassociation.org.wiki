@@ -32,7 +32,13 @@ FELIKS_IP worldcubeassociation.org www.worldcubeassociation.org
 ## Step 3 (ON MACKY: proxy all requests to macky on to feliks)
 Edit `/etc/nginx/conf.d/worldcubeassociation.org.conf` on macky (the current production server)
 TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/cubing/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
+
 ```
+upstream app {
+  # Path to Unicorn SOCK file
+  server unix:/tmp/unicorn.wca.sock fail_timeout=0;
+}
+
 server {
   server_name www.worldcubeassociation.org localhost;
 
@@ -43,6 +49,28 @@ server {
     proxy_pass https://FELIKS_IP;
   }
 }
+
+server {
+  listen 80;
+  server_name worldcubeassociation.org localhost;
+
+  return 301 https://$server_name$request_uri;
+}
+# Redirect naked domain HTTPS traffic to HTTPS on www....
+server {
+  server_name worldcubeassociation.org;
+
+  listen 443 ssl;
+  include wca_https.conf;
+
+  return 301 https://www.$server_name$request_uri;
+}
+```
+
+Then restart nginx:
+
+```
+~ @production> sudo nginx -s reload
 ```
 
 - TODO - disable cron jobs on old server (`crontab -e`)

@@ -1,19 +1,20 @@
+Log in to Amazon AWS using the link and credentials from the secrets doc.
 
-![Click EC2](http://i.imgur.com/mMsJdEW.png)
+Click on EC2: ![](http://i.imgur.com/mMsJdEW.png)
 
-![Click Launch Instance](http://i.imgur.com/aRJE5VN.png)
+Click Launch Instance: ![](http://i.imgur.com/aRJE5VN.png)
 
-![Select Ubuntu 14.04](http://i.imgur.com/lLkM8og.png)
+Select Ubuntu 14.04: ![](http://i.imgur.com/lLkM8og.png)
 
-![Select m3.medium and click Next: Configure Instance Details](http://i.imgur.com/wN6vIBd.png)
+Select m3.medium and click Next: Configure Instance Details ![](http://i.imgur.com/wN6vIBd.png)
 
-![Click Next: Add Storage](http://i.imgur.com/x7FwV78.png)
+Click Next: Add Storage: ![](http://i.imgur.com/x7FwV78.png)
 
-![Change size to 32 GiB and click Next: Tag Instace](http://i.imgur.com/PDsw7jZ.png)
+Change size to 32 GiB and click Next: Tag Instance: ![](http://i.imgur.com/PDsw7jZ.png)
 
-![Click Next: Configure Security Group](http://i.imgur.com/gF09zDE.png)
+Click Next: Configure Security Group: ![](http://i.imgur.com/gF09zDE.png)
 
-![Select existing security group launch-wizard-1](http://i.imgur.com/GjaVkBM.png)
+Select existing security group launch-wizard-1: ![](http://i.imgur.com/GjaVkBM.png)
 
 Click "Review and Launch", and then click "Launch" on the next page. At this point, you'll be prompted to select or create a key pair in order to have ssh access to the new server.
 

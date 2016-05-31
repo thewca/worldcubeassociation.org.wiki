@@ -6,6 +6,7 @@ Once you've spun up a new server, there's some work required to switch from the 
 2. On feliks: rsync the database dump from macky and import it into mysql.
 3. Change the nginx config on macky to proxy all requests to feliks.
 4. Change the DNS records for worldcubeassociation.org from pointing at macky to pointing at feliks.
+5. After DNS has propagated everywhere, terminate macky.
 
 There is a small window of time between steps 1 and 3 where people will be making HTTP requests to macky that may affect the database and those changes will just disappear. Someday we may have an external mysql server, and this race can go away, but for now, this is the most practical solution. TODO - a simple intermediate solution might be to put the old db in read only mode? I (jfly) don't know enough about mysql to know how hard that would be.
 

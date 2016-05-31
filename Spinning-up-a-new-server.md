@@ -31,7 +31,7 @@ Copy the ssh command on the dialog box that appears. ![ssh command](http://i.img
 Combine that command with the [provision command from the README](https://github.com/cubing/worldcubeassociation.org#provision-new-vm). For example:
 
 ```
-time ssh -i "jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
+time ssh -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
 ```
 
 (from crontab -l)

@@ -1,6 +1,6 @@
 # Passing the torch
 
-Once you've spun up a new server, there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks. We want to spin down macky and replace it with feliks.
+Once you've [spun up a new server](https://github.com/cubing/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-1), there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks. We want to spin down macky and replace it with feliks.
 
 1. Run a database dump on macky.
 2. On feliks: rsync the database dump from macky and import it into mysql.

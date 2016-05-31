@@ -10,7 +10,11 @@ Once you've spun up a new server, there's some work required to switch from the 
 
 There is a small window of time between steps 1 and 3 where people will be making HTTP requests to macky that may affect the database and those changes will just disappear. Someday we may have an external mysql server, and this race can go away, but for now, this is the most practical solution. TODO - a simple intermediate solution might be to put the old db in read only mode? I (jfly) don't know enough about mysql to know how hard that would be.
 
-**NOTE**: Of course, before doing any of the steps above, you should smoke check the new server (feliks) by editing your `/etc/hosts` file to make it point at feliks's ip.
+**NOTE**: Of course, before doing any of the steps above, you should smoke check the new server (feliks) by editing your `/etc/hosts` file to make worldcubeassociation.org point at feliks's ip. For example:
+
+```
+54.186.247.125 worldcubeassociation.org www.worldcubeassociation.org
+```
 
 ## Step 1 (ON MACKY: database dump)
 (from crontab -l)

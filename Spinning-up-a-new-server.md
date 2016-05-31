@@ -1,4 +1,19 @@
-TODO - amazon settings/screenshots?
+
+![Click EC2](http://i.imgur.com/mMsJdEW.png)
+
+![Click Launch Instance](http://i.imgur.com/aRJE5VN.png)
+
+![Select Ubuntu 14.04](http://i.imgur.com/lLkM8og.png)
+
+![Select m3.medium and click Next: Configure Instance Details](http://i.imgur.com/wN6vIBd.png)
+
+![Click Next: Add Storage](http://i.imgur.com/x7FwV78.png)
+
+![Change size to 32 GiB and click Next: Tag Instace](http://i.imgur.com/PDsw7jZ.png)
+
+![Click Next: Configure Security Group](http://i.imgur.com/gF09zDE.png)
+
+![Select existing security group launch-wizard-1](http://i.imgur.com/GjaVkBM.png)
 
 (from README.md)
 ```

@@ -85,6 +85,6 @@ Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AN
 
 ## Step 5 (terminate macky)
 
-Wait for DNS to propagate across the world. I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation.
+Wait for DNS to propagate across the world. I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation. Even if whatsmydns.net shows that DNS has fully propagated, wait at least 24 hours before spinning down the old server. I (jfly) have personally experienced pain with my home router aggressively caching DNS entries.
 
 ![](http://i.imgur.com/nCbak7e.png)

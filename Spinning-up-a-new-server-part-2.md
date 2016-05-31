@@ -25,7 +25,7 @@ There is a small window of time between steps 1 and 3 where people will be makin
 > /home/cubing/worldcubeassociation.org/scripts/db.sh drop_and_import /home/cubing/worldcubeassociation.org/secrets/wca_db/
 ```
 
-## Step 3 (proxy all requests to macky on to feliks)
+## Step 3 (ON MACKY: proxy all requests to macky on to feliks)
 Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the macky (the current production server)
 TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/cubing/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
 ```
@@ -42,3 +42,11 @@ server {
 ```
 
 - TODO - disable cron jobs on old server (`crontab -e`)
+
+## Step 4 (change DNS)
+
+TODO
+
+## Step 5 (terminate macky)
+
+TODO

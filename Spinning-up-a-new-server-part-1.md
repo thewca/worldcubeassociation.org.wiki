@@ -28,10 +28,10 @@ Right click on the instance and select "Connect". ![Connect to new instance](htt
 
 Copy the ssh command on the dialog box that appears. ![ssh command](http://i.imgur.com/iJH55WP.png)
 
-Combine that command with the [provision command from the README](https://github.com/cubing/worldcubeassociation.org#provision-new-vm). Don't forget the -A, it's important (you need to have ssh keys set up to access the current production server). For example:
+Suffix that command with `-A 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'`. Don't forget the -A, it's important (you need to have ssh keys set up to access the current production server)! For example:
 
 ```
-time ssh -A -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
+time ssh -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com -A 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
 ```
 
 After about 45 minutes, you should have a new server running. Proceed on to [Spinning up a new server part 2](https://github.com/cubing/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-2).

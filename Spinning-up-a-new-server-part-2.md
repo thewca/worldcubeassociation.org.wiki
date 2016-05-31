@@ -1,6 +1,6 @@
 # Passing the torch
 
-Once you've spun up a new server, there's some work required to switch from the old server to the new one. Our basic system for switching servers goes like this. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks.
+Once you've spun up a new server, there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks.
 
 1. Run a database dump on macky.
 2. On feliks: rsync the database dump from macky and import it into mysql.

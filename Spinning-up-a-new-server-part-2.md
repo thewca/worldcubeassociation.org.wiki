@@ -1,32 +1,31 @@
+# Passing the torch
+
 Once you've spun up a new server, there's some work required to switch from the old server to the new one. Our basic system for switching servers goes like this. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks.
 
 1. Run a database dump on macky.
 2. On feliks: rsync the database dump from macky and import it into mysql.
-3. Change the nginx config macky to proxy all requests to feliks.
+3. Change the nginx config on macky to proxy all requests to feliks.
 4. Change the DNS records for worldcubeassociation.org from pointing at macky to pointing at feliks.
 
-There is a small window of time between steps 1 and 3 where people will be making HTTP requests to macky that may affect the database and those changes will just disappear. Someday we may have an external mysql server, and this race can go away, but for now, this is the most practical solution.
+There is a small window of time between steps 1 and 3 where people will be making HTTP requests to macky that may affect the database and those changes will just disappear. Someday we may have an external mysql server, and this race can go away, but for now, this is the most practical solution. TODO - a simple intermediate solution might be to put the old db in read only mode? I (jfly) don't know enough about mysql to know how hard that would be.
 
 **NOTE**: Of course, before doing any of the steps above, you should smoke check the new server (feliks) by editing your `/etc/hosts` file to make it point at feliks's ip.
 
-
+## Step 1 (ON MACKY: database dump)
 (from crontab -l)
 ```
 ~/worldcubeassociation.org/WcaOnRails @production> /home/cubing/worldcubeassociation.org/scripts/db.sh dump /home/cubing/worldcubeassociation.org/secrets/wca_db
 ```
 
+## Step 2 (ON FELIKS: rsync and import the database dump)
 (from wca-bootstrap.sh)
 ```
-rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcubeassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
+> rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcubeassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
+> /home/cubing/worldcubeassociation.org/scripts/db.sh drop_and_import /home/cubing/worldcubeassociation.org/secrets/wca_db/
 ```
 
-Import that freshly rsynced database dump
-```
-~ @production> /home/cubing/worldcubeassociation.org/scripts/db.sh drop_and_import /home/cubing/worldcubeassociation.org/secrets/wca_db/
-```
-
-
-# Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the production server
+## Step 3 (proxy all requests to macky on to feliks)
+Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the macky (the current production server)
 TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/cubing/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
 ```
 server {
@@ -41,5 +40,4 @@ server {
 }
 ```
 
-- TODO - put old db in read only mode?
 - TODO - disable cron jobs on old server (`crontab -e`)

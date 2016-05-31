@@ -1,0 +1,36 @@
+
+
+
+(from crontab -l)
+```
+~/worldcubeassociation.org/WcaOnRails @production> /home/cubing/worldcubeassociation.org/scripts/db.sh dump /home/cubing/worldcubeassociation.org/secrets/wca_db
+```
+
+(from wca-bootstrap.sh)
+```
+rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcubeassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
+```
+
+Import that freshly rsynced database dump
+```
+~ @production> /home/cubing/worldcubeassociation.org/scripts/db.sh drop_and_import /home/cubing/worldcubeassociation.org/secrets/wca_db/
+```
+
+
+# Edit /etc/nginx/conf.d/worldcubeassociation.org.conf on the production server
+TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/cubing/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
+```
+server {
+  server_name www.worldcubeassociation.org localhost;
+
+  listen 443 ssl;
+  include wca_https.conf;
+
+  location / {
+    proxy_pass https://54.213.214.117;
+  }
+}
+```
+
+- TODO - put old db in read only mode?
+- TODO - disable cron jobs on old server (`crontab -e`)

@@ -15,6 +15,20 @@
 
 ![Select existing security group launch-wizard-1](http://i.imgur.com/GjaVkBM.png)
 
+Click "Review and Launch", and then click "Launch" on the next page. At this point, you'll be prompted to select or create a key pair in order to have ssh access to the new server.
+
+Go back to EC2, then click on "Instances" to see all the running instances.
+
+![List of running instances](http://i.imgur.com/PEG3MLF.png)
+
+Give the new instance a descriptive name. ![Assigning instance name](http://i.imgur.com/UJlQeDS.png)
+
+Right click on the instance and select "Connect". ![Connect to new instance](http://i.imgur.com/03H0JaU.png)
+
+Copy the ssh command on the dialog box that appears. ![ssh command](http://i.imgur.com/iJH55WP.png)
+
+
+
 (from README.md)
 ```
 time ssh -A user@example.com 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'

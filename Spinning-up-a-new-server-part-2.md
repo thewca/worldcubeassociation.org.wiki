@@ -77,8 +77,14 @@ Then restart nginx:
 
 ## Step 4 (change DNS)
 
-TODO
+Log in to domains.google.com using the credentials from the secret doc.
+
+Click on Configure DNS for worldcubeassociation.org: ![](http://i.imgur.com/o7wLsc4.png)
+
+Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AND the www subdomain: ![](http://i.imgur.com/IaPGuCf.png).
 
 ## Step 5 (terminate macky)
 
-TODO
+Wait for DNS to propagate across the world. I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation.
+
+![](http://i.imgur.com/nCbak7e.png)

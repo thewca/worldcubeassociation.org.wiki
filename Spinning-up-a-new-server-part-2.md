@@ -13,7 +13,7 @@ There is a small window of time between steps 1 and 3 where people will be makin
 **NOTE**: Of course, before doing any of the steps above, you should smoke check the new server (feliks) by editing your `/etc/hosts` file to make worldcubeassociation.org point at feliks's ip. For example:
 
 ```
-54.186.247.125 worldcubeassociation.org www.worldcubeassociation.org
+MACKY_IP worldcubeassociation.org www.worldcubeassociation.org
 ```
 
 ## Step 1 (ON MACKY: database dump)
@@ -40,7 +40,7 @@ server {
   include wca_https.conf;
 
   location / {
-    proxy_pass https://54.213.214.117;
+    proxy_pass https://MACKY_IP;
   }
 }
 ```

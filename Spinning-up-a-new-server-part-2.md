@@ -1,4 +1,13 @@
+Once you've spun up a new server, there's some work required to switch from the old server to the new one. Our basic system for switching servers goes like this. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks.
 
+1. Run a database dump on macky.
+2. On feliks: rsync the database dump from macky and import it into mysql.
+3. Change the nginx config macky to proxy all requests to feliks.
+4. Change the DNS records for worldcubeassociation.org from pointing at macky to pointing at feliks.
+
+There is a small window of time between steps 1 and 3 where people will be making HTTP requests to macky that may affect the database and those changes will just disappear. Someday we may have an external mysql server, and this race can go away, but for now, this is the most practical solution.
+
+Of course, before doing any of the steps above, you should smoke check the new server (feliks) by editing your `/etc/hosts` file to make it point at feliks's ip.
 
 
 (from crontab -l)

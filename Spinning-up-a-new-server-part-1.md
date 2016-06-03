@@ -16,7 +16,7 @@ Click Next: Configure Security Group: ![](http://i.imgur.com/gF09zDE.png)
 
 Select existing security group launch-wizard-1: ![](http://i.imgur.com/GjaVkBM.png)
 
-Click "Review and Launch", and then click "Launch" on the next page. At this point, you'll be prompted to select or create a key pair in order to have ssh access to the new server.
+Click "Review and Launch", and then click "Launch" on the next page. At this point, you'll be prompted to select or create a key pair in order to have ssh access to the new server. It is recommended that you create your own key.
 
 Go back to EC2, then click on "Instances" to see all the running instances.
 

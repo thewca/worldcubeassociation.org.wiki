@@ -34,6 +34,8 @@ Suffix that command with `-A 'sudo wget https://raw.githubusercontent.com/cubing
 time ssh -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com -A 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
 ```
 
+If the rsync fails, make sure your ssh key is added to the agent by running `ssh-add -L`. If that returns nothing, do `ssh-add` to add your ssh key to the agent and then try again. 
+
 After about 45 minutes, you should have a new server running. Proceed on to [Spinning up a new server part 2](https://github.com/cubing/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-2).
 
 **NOTE** Due to [bug #687](https://github.com/cubing/worldcubeassociation.org/issues/687), you have to run `worldcubeassociation.org/scripts/deploy.sh rebuild_rails` once to start up the delayed_job workers.

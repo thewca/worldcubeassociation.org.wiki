@@ -90,3 +90,7 @@ I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propa
 Before terminating macky, we must wait for DNS to propagate across the world. Even if whatsmydns.net shows that DNS has fully propagated, wait at least 24 hours before spinning down the old server. I (jfly) have personally experienced pain with my home router aggressively caching DNS entries.
 
 ![](http://i.imgur.com/nCbak7e.png)
+
+## Step 6 (update EC2 descriptions on AWS)
+
+Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production"

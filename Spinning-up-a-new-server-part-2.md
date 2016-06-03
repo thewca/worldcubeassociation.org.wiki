@@ -93,4 +93,4 @@ Before terminating macky, we must wait for DNS to propagate across the world. Ev
 
 ## Step 6 (update EC2 descriptions on AWS)
 
-Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production"
+Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production".

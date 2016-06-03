@@ -40,4 +40,4 @@ After about 45 minutes, you should have a new server running. Proceed on to [Spi
 
 **NOTE** Due to [bug #687](https://github.com/cubing/worldcubeassociation.org/issues/687), you have to run `worldcubeassociation.org/scripts/deploy.sh rebuild_rails` once to start up the delayed_job workers.
 
-**NOTE** Due to [bug #687](https://github.com/cubing/worldcubeassociation.org/issues/693), you have to compute auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.
+**NOTE** Due to [bug #693](https://github.com/cubing/worldcubeassociation.org/issues/693), you have to compute auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.

@@ -83,6 +83,8 @@ Click on Configure DNS for worldcubeassociation.org: ![](http://i.imgur.com/o7wL
 
 Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AND the www subdomain: ![](http://i.imgur.com/IaPGuCf.png).
 
+**NOTE** Due to [bug #687](https://github.com/cubing/worldcubeassociation.org/issues/693), you have to run computer auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.
+
 ## Step 5 (update EC2 descriptions on AWS, track DNS, email software@, and terminate macky)
 
 On the AWS EC2 panel, update the description of macky to "Old WCA server that is proxying" and feliks to "WCA Production".

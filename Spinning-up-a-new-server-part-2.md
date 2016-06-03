@@ -83,14 +83,12 @@ Click on Configure DNS for worldcubeassociation.org: ![](http://i.imgur.com/o7wL
 
 Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AND the www subdomain: ![](http://i.imgur.com/IaPGuCf.png).
 
-## Step 5 (track DNS, email software@, and terminate macky)
+## Step 5 (update EC2 descriptions on AWS, track DNS, email software@, and terminate macky)
+
+Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production".
 
 I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation. Send out an email to software@ explaining that you spun up a new server, and include a link to the whatsmydns.net propagation. The url should look like: https://www.whatsmydns.net/#A/worldcubeassociation.org/FELIKS_IP.
 
 Before terminating macky, we must wait for DNS to propagate across the world. Even if whatsmydns.net shows that DNS has fully propagated, wait at least 24 hours before spinning down the old server. I (jfly) have personally experienced pain with my home router aggressively caching DNS entries.
 
 ![](http://i.imgur.com/nCbak7e.png)
-
-## Step 6 (update EC2 descriptions on AWS)
-
-Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production".

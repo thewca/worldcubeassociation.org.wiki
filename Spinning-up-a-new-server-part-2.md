@@ -85,7 +85,7 @@ Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AN
 
 ## Step 5 (update EC2 descriptions on AWS, track DNS, email software@, and terminate macky)
 
-Update the description of the macky to "Old WCA server that is proxying" and feliks to "WCA Production".
+On the AWS EC2 panel, update the description of macky to "Old WCA server that is proxying" and feliks to "WCA Production".
 
 I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation. Send out an email to software@ explaining that you spun up a new server, and include a link to the whatsmydns.net propagation. The url should look like: https://www.whatsmydns.net/#A/worldcubeassociation.org/FELIKS_IP.
 

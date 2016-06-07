@@ -1,3 +1,5 @@
+(This document only applies to software team members)
+
 # Policy for merging code
 
 Everyone (even the software team leader =)) must send in a PR for every change they make. If the PR addresses a critical issue, then you can merge it up immediately, but otherwise, you should wait for someone to comment with a LGTM before merging up your own PR. The only time you should merge up someone else's PR is if it's a PR from someone who is not a member of the WCA Software Team.

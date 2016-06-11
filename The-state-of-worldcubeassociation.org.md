@@ -10,7 +10,7 @@
   - [`/results/`](https://www.worldcubeassociation.org/results/)
   - [`/results/events.php`](https://www.worldcubeassociation.org/results/events.php) ("Rankings")
   - [`/results/regions.php`](https://www.worldcubeassociation.org/results/regions.php) ("Records")
-  - [`/results/competitions.php`](https://www.worldcubeassociation.org/results/competitions.php)
+  - [`/results/competitions.php`](https://www.worldcubeassociation.org/results/competitions.php) (ported to rails!)
   - [`/results/persons.php`](https://www.worldcubeassociation.org/results/persons.php)
   - [`/results/media.php`](https://www.worldcubeassociation.org/results/media.php)
     - [`/results/media_insertion.php`](https://www.worldcubeassociation.org/results/media_insertion.php)

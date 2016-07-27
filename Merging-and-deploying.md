@@ -13,6 +13,8 @@ Don't merge up your code until you're ready to deploy it.
 3. Deploy your code to the production server: `ssh -A cubing@worldcubeassociation.org worldcubeassociation.org/scripts/deploy.sh pull_latest rebuild_regs rebuild_rails`.
   - Note: The `rebuild_regs` step takes a while, and can usually be safely skipped.
   - Note: This command needs to be run twice in the event `deploy.sh` changes. See https://github.com/cubing/worldcubeassociation.org/issues/651.
-4. Run any migrations if necessary. TODO - explain how
+4. Run any migrations if necessary.
+  - To check if there are any pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate:status`
+  - To run all pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate`
 5. Run chef if necessary. TODO - explain how
 6. Depending on the nature of this change, send an email to the relevant parties. Always cc software@ when emailing other teams.

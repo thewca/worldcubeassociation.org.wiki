@@ -9,3 +9,4 @@ To activate a locale:
 - Activate the `moment` locale in the `assets/javascripts/application.js` (see the 'fr' example)
 
 You can check missing translations by running `i18n-tasks missing` in the `WcaOnRails` directory.
+5 translations are expected to be missing (those under 'datepicker' or 'timepicker') for every language but english.

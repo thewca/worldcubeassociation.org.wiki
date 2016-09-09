@@ -11,7 +11,6 @@ Don't merge up your code until you're ready to deploy it.
 1. You can click the green merge button, but if you'd rather keep the commit history clean, you can also push via the command line and do a FF if you want.
 2. Merge your code to the production branch. `git fetch upstream && git push upstream upstream/master:production`.
 3. Deploy your code to the production server: `ssh -A cubing@worldcubeassociation.org worldcubeassociation.org/scripts/deploy.sh pull_latest rebuild_regs rebuild_rails`.
-  - Note: The `rebuild_regs` step takes a while, and can usually be safely skipped.
   - Note: This command needs to be run twice in the event `deploy.sh` changes. See https://github.com/cubing/worldcubeassociation.org/issues/651.
 4. Run any migrations if necessary.
   - To check if there are any pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate:status`

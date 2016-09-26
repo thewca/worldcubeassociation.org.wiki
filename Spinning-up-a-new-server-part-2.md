@@ -1,6 +1,6 @@
 # Passing the torch
 
-Once you've [spun up a new server](https://github.com/cubing/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-1), there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks. We want to spin down macky and replace it with feliks.
+Once you've [spun up a new server](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-1), there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks. We want to spin down macky and replace it with feliks.
 
 1. Run a database dump on macky.
 2. On feliks: rsync the database dump from macky and import it into mysql.
@@ -31,7 +31,7 @@ FELIKS_IP worldcubeassociation.org www.worldcubeassociation.org
 
 ## Step 3 (ON MACKY: proxy all requests to macky on to feliks)
 Edit `/etc/nginx/conf.d/worldcubeassociation.org.conf` on macky (the current production server)
-TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/cubing/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
+TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/thewca/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
 
 ```
 upstream app {

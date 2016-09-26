@@ -14,11 +14,11 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 
 ![Authorize popup](http://i.imgur.com/DskjdYp.png)
 
-4) After you click the green button, you'll be redirected to your redirect url. If you set your redirect url to `urn:ietf:wg:oauth:2.0:oob`, you'll be redirected back to the WCA website, and it will be very easy to see your authorization code ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L37-L38)):
+4) After you click the green button, you'll be redirected to your redirect url. If you set your redirect url to `urn:ietf:wg:oauth:2.0:oob`, you'll be redirected back to the WCA website, and it will be very easy to see your authorization code ([see test code](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L37-L38)):
 
 ![Success redirect URL](http://i.imgur.com/nGGQON7.png)
 
-5) Next, you must convert the authorization code you got in step 4 into an access token ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L40-L47))
+5) Next, you must convert the authorization code you got in step 4 into an access token ([see test code](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L40-L47))
 
 ```bash
 ~ @kaladin> curl -X POST -F grant_type=authorization_code -F client_id=<APPLICATION_ID> -F client_secret=<SECRET> -F code=<CODE> -F redirect_uri=urn:ietf:wg:oauth:2.0:oob https://www.worldcubeassociation.org/oauth/token
@@ -27,7 +27,7 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 
 NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 
-6) Lastly, try hitting the `/me` route with your new access token! ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L76))
+6) Lastly, try hitting the `/me` route with your new access token! ([see test code](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L76))
 
 ```bash
 ~ @kaladin> curl -H "Authorization: Bearer dfd52608e547abb7d44b209a01ec6f3983494dae25be333b05646361a79632b9" https://www.worldcubeassociation.org/api/v0/me
@@ -36,4 +36,4 @@ NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 
 ## How to use response_type "token"
 
-This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret. Until we write this up in more detail, you will have to deduce how it works from our [test](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51).
+This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret. Until we write this up in more detail, you will have to deduce how it works from our [test](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51).

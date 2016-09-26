@@ -28,16 +28,16 @@ Right click on the instance and select "Connect". ![Connect to new instance](htt
 
 Copy the ssh command on the dialog box that appears. ![ssh command](http://i.imgur.com/iJH55WP.png)
 
-Suffix that command with `-A 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'`. Don't forget the -A, it's important (you need to have ssh keys set up to access the current production server)! For example:
+Suffix that command with `-A 'sudo wget https://raw.githubusercontent.com/thewca/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'`. Don't forget the -A, it's important (you need to have ssh keys set up to access the current production server)! For example:
 
 ```
-time ssh -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com -A 'sudo wget https://raw.githubusercontent.com/cubing/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
+time ssh -i "/home/jeremy/.ssh/jfly-kaladin-arch.pem" ubuntu@ec2-54-200-128-252.us-west-2.compute.amazonaws.com -A 'sudo wget https://raw.githubusercontent.com/thewca/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'
 ```
 
 If the rsync fails, make sure your ssh key is added to the agent by running `ssh-add -L`. If that returns nothing, do `ssh-add` to add your ssh key to the agent and then try again. 
 
-After about 45 minutes, you should have a new server running. Proceed on to [Spinning up a new server part 2](https://github.com/cubing/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-2).
+After about 45 minutes, you should have a new server running. Proceed on to [Spinning up a new server part 2](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-2).
 
-**NOTE** Due to [bug #687](https://github.com/cubing/worldcubeassociation.org/issues/687), you have to run `worldcubeassociation.org/scripts/deploy.sh rebuild_rails` once to start up the delayed_job workers.
+**NOTE** Due to [bug #687](https://github.com/thewca/worldcubeassociation.org/issues/687), you have to run `worldcubeassociation.org/scripts/deploy.sh rebuild_rails` once to start up the delayed_job workers.
 
-**NOTE** Due to [bug #693](https://github.com/cubing/worldcubeassociation.org/issues/693), you have to compute auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.
+**NOTE** Due to [bug #693](https://github.com/thewca/worldcubeassociation.org/issues/693), you have to compute auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.

@@ -2,9 +2,16 @@
 
 # Policy for merging code
 
-Everyone (even the software team leader =)) must send in a PR for every change they make. If the PR addresses a critical issue, then you can merge it up immediately, but otherwise, you should wait for someone to comment with a LGTM (or they "approve" the changes through GitHub's new review system) before merging up your own PR. The only time you should merge up someone else's PR is if it's a PR from someone who is not a member of the WCA Software Team.
+Everyone (even the software team leader =)) must send in a PR for every change they make. If the PR addresses a critical issue, then you can merge it up immediately, but otherwise, you should wait for someone to comment with a LGTM before merging up your own PR.
 
-Don't merge up your code until you're ready to deploy it.
+If you're not getting a LGTM, but you have responded to all the comments on your PR, please use your best judgement how to proceed. Two reasonable ways to handle this:
+
+1. If I know these changes are controversial, or I'm not 100% in love with the way I implemented something, I'll hound people to look at my code and give me comments.
+2. If you're confident these changes are innocuous and you're happy with your implementation, pick a reasonable date in the future, and add a comment to your PR telling people you plan to merge your code on that date unless someone speaks up.
+
+The only time you should merge up someone else's PR is if it's a PR from someone who is not a member of the WCA Software Team.
+
+**Do not merge up your code until you're ready to deploy it.**
 
 # How to merge and deploy a PR
 

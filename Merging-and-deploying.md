@@ -13,7 +13,7 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 
 **Do not merge up your code until you're ready to deploy it.**
 
-**If your code contains a migration, please test it against staging before running it on production.**
+**If your code contains a migration, please run it on staging before running it on production.**
 
 # How to merge and deploy a PR
 

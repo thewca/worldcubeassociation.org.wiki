@@ -13,6 +13,8 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 
 **Do not merge up your code until you're ready to deploy it.**
 
+**If your code contains a migration, please test it against staging before running it on production.**
+
 # How to merge and deploy a PR
 
 1. You can click the green merge button, but if you'd rather keep the commit history clean, you can also push via the command line and do a FF if you want.

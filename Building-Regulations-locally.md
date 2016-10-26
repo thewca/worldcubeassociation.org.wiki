@@ -6,7 +6,7 @@ The requirements to build the Regulations locally are pretty small, and can be f
 The following system packages are needed:
 `git`, `python-pip`, `fonts-unfonts-core`, `fonts-wqy-microhei`, `fonts-ipafont`, `lmodern`
 
-I'm fairly confident the first two are likely already installed on your system, and the last four are needed to build pdfs for the CJK translations of the Regulations.
+I'm fairly confident the first two are likely to be already installed on your system, and the last four are needed to build pdfs for the CJK translations of the Regulations.
 Please note that the name may differ a bit depending on your Linux distribution.
 
 The html/pdf/json generation is done by the [WCA Regulations Compiler](https://github.com/thewca/wca-regulations-compiler), which can be installed through `pip`:

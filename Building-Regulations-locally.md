@@ -26,7 +26,7 @@ tar -xf wkhtml.tar.xz --strip-components=1 -C /usr/local
 
 From the root of the repository, just run:
 ```
-./scripts/deploy.sh reguild_regs
+./scripts/deploy.sh rebuild_regs
 ```
 
 The script will detect if anything needs to be (re)built and do it.

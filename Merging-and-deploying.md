@@ -24,6 +24,6 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 4. Run any migrations if necessary.
   - To check if there are any pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate:status`
   - To run all pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate`
-  - Restart the application after migrations: `~/worldcubeassociation.org @production> ./script/deploy.sh restart_app`
+  - Restart the application after migrations: `~/worldcubeassociation.org @production> ./scripts/deploy.sh restart_app`
 5. Run chef if necessary: `sudo chef-solo -o 'role[wca]' -l debug -L /tmp/chef-debug.log`. The `-l` and `-L` options are for debugging, it might be nice to have a log of what happened in case it didn't do what we expected.
 6. Depending on the nature of this change, send an email to the relevant parties. Always cc software@ when emailing other teams. **In particular, the Board would like to be notified of all non trivial UI changes.**

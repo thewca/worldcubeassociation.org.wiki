@@ -1,3 +1,5 @@
+## Note: We have some experimental extensions to this JSON documented [here](https://docs.google.com/document/d/1jiGjmBoG_-5uZOF3RicMKZmZEI7rcPaQ6ax5z785vVs/edit). Please reach out to the WCA Software Team if you have any questions about this.
+
 The aggregate Competition object:
 ```
 {

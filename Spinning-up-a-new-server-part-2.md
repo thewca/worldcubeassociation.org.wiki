@@ -47,6 +47,7 @@ server {
 
   location / {
     proxy_pass https://FELIKS_IP;
+    proxy_set_header Host $host; // See https://github.com/thewca/worldcubeassociation.org/issues/1064
   }
 }
 

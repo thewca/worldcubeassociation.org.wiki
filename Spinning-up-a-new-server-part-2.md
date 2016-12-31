@@ -19,7 +19,7 @@ FELIKS_IP worldcubeassociation.org www.worldcubeassociation.org
 ## Step 1 (ON MACKY: database dump)
 (from crontab -l)
 ```
-~/worldcubeassociation.org/WcaOnRails @production> /home/cubing/worldcubeassociation.org/scripts/db.sh dump /home/cubing/worldcubeassociation.org/secrets/wca_db
+~ @production> /home/cubing/worldcubeassociation.org/scripts/db.sh dump /home/cubing/worldcubeassociation.org/secrets/wca_db
 ```
 
 ## Step 2 (ON FELIKS: rsync and import the database dump)

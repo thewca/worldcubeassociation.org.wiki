@@ -10,3 +10,29 @@ To activate a locale:
 
 You can check missing translations by running `i18n-tasks missing` in the `WcaOnRails` directory.
 5 translations are expected to be missing (those under 'datepicker' or 'timepicker') for every language but english.
+
+## Dealing with special keys
+
+### Using variables
+
+### Using html
+
+todo
+
+### Dealing with pluralization
+
+todo
+
+
+## The Internationalizer
+
+### Getting started
+
+todo: a small walkthrough
+
+
+### Synchronizing/Updating a remote locale
+
+todo: describe why it's good and how to use it
+
+

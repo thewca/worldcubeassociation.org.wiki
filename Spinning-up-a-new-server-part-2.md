@@ -81,11 +81,11 @@ Log in to domains.google.com using the credentials from the secret doc.
 
 Click on Configure DNS for worldcubeassociation.org: ![](http://i.imgur.com/o7wLsc4.png)
 
-Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png) AND the www subdomain: ![](http://i.imgur.com/IaPGuCf.png).
+Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png).
 
 ## Step 5 (update EC2 descriptions on AWS, track DNS, email software@, and terminate macky)
 
-On the AWS EC2 panel, update the description of macky to "Old WCA server that is proxying" and feliks to "WCA Production".
+On the AWS EC2 panel, update the description of macky to "Old worldcubeassociation.org that is proxying" and feliks to "worldcubeassociation.org".
 
 I've been using [whatsmydns.net](https://www.whatsmydns.net/) to track DNS propagation. Send out an email to software@ explaining that you spun up a new server, and include a link to the whatsmydns.net propagation. The url should look like: https://www.whatsmydns.net/#A/worldcubeassociation.org/FELIKS_IP.
 

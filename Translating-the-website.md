@@ -40,7 +40,7 @@ There are basically 3 things you need to be careful about, and they are describe
 
 ### Using variables
 
-Sometimes translated strings contain variables. For example lets look at the waiting list message displayed when your registration at a competition is pending:
+Sometimes translated strings contain variables. For example let's look at the waiting list message displayed when your registration at a competition is pending:
 
 ```yaml
 waiting_list: "You are currently number %{i} of %{n} on the waiting list."

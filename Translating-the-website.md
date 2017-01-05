@@ -26,7 +26,7 @@ We have a dedicated application to help you with the translation process ("Inter
 If you know how to submit a pull-request (PR), feel free to do so :)
 (TODO: add a link to an example commit on how to activate a locale when we have one)
 
-If you have any question or feedback about this, feel free to contact the software team!
+If you have any questions or feedback about this, feel free to contact the software team!
 
 ## Dealing with special keys
 

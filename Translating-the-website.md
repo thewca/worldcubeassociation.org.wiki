@@ -14,7 +14,7 @@
 
 ## General notes
 
-Although there is around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.
+Although there are around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.
 Compared to the 10000+ words of the Regulations and Guidelines, it should be pretty easy to handle ;)
 
 You don't need knowledge about git, github, or anything about the website internals to be able to translate the website.

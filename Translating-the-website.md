@@ -36,7 +36,7 @@ When we want to output a translated sentence (also know as *string*) on the webs
 For example if we want to show the title of the Competitions index page, we use the key `competitions.index.title` that then gets replaced by "Competitions" if the language is English, or "Compétitions" if the language is French.
 
 Most of the keys need translation as simple as that, however some of them are slightly more complicated and are worth explaining.
-There is basically 3 things you need to be careful about, and they are described in the next 3 subsections.
+There are basically 3 things you need to be careful about, and they are described in the next 3 subsections.
 
 ### Using variables
 

@@ -18,7 +18,7 @@ Although there is around 500 keys to translate, most of them are very simple and
 Compared to the 10000+ words of the Regulations and Guidelines, it should be pretty easy to handle ;)
 
 You don't need knowledge about git, github, or anything about the website internals to be able to translate the website.
-However it will be easier for you if you are already familiar with the public parts of the WCA website!
+However it will be easier for you if you are already familiar with the public pages of the WCA website!
 
 Everything is stored in one big file per language that is called a "locale file", it's equivalent to a dictionary.
 We have a dedicated application to help you with the translation process ("Internationalize", with a tutorial in the second part of this page), and basically you can just email the software team the resulting locale file after the translation, with your language name in your language.
@@ -40,7 +40,7 @@ There is basically 3 things you need to be careful about, and they are described
 
 ### Using variables
 
-Sometimes translated strings contain variables. For example let's look at the waiting list message displayed when your registration at a competition is pending:
+Sometimes translated strings contain variables. For example lets look at the waiting list message displayed when your registration at a competition is pending:
 
 ```yaml
 waiting_list: "You are currently number %{i} of %{n} on the waiting list."

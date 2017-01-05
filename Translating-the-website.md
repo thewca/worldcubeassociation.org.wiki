@@ -167,7 +167,7 @@ Then you just have to send it (with your language name in your language) to the 
 
 
 The website evolves rapidly, so you may want to keep the translation up to date regularly.
-The next subsection cover synchronization.
+The next subsection covers synchronization.
 
 ### Synchronizing/Updating a remote locale
 

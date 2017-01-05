@@ -32,7 +32,7 @@ If you have any questions or feedback about this, feel free to contact the softw
 
 Before you rush into the application to happily translate the locale file, here is some basic information about how translations work, **please read them carefuly**!
 
-When we want to output a translated sentence (also know as *string*) on the website, we use a reference *key* that is then used by our application to get the actual text in the language of the user, if available.
+When we want to output a translated sentence (also known as *string*) on the website, we use a reference *key* that is then used by our application to get the actual text in the language of the user, if available.
 For example if we want to show the title of the Competitions index page, we use the key `competitions.index.title` that then gets replaced by "Competitions" if the language is English, or "Compétitions" if the language is French.
 
 Most of the keys need translation as simple as that, however some of them are slightly more complicated and are worth explaining.

@@ -1,3 +1,17 @@
+
+## Table of Contents
+
+* [General notes](#general-notes)
+* [Dealing with special keys](#dealing-with-special-keys)
+   * [Using variables](#using-variables)
+   * [Using html](#using-html)
+   * [Dealing with pluralization](#dealing-with-pluralization)
+* [The "Internationalize" application](#internationalize)
+   * [Getting started](#getting-started)
+   * [Synchronizing/Updating a remote locale](#synchronizingupdating-a-remote-locale)
+* [Bonus: Translating non WCA-specific parts of the application](#bonus-translating-non-wca-specific-parts-of-the-application)
+* [Bonus: Dev notes](#bonus-dev-notes)
+
 ## General notes
 
 Although there is around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.

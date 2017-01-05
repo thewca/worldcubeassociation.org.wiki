@@ -1,38 +1,195 @@
-This doc is a WIP, and contains only raw information that I took note of while doing i18n.
+## General notes
 
-Files to translate are either given by the gem (eg: momentjs), or in the `config/locales` directory.
-Some files there may be available at the application's repo (eg: kaminari, rails, etc.).
-Everything specific to the website is in `en.yml`, which is the file needing an actual translation.
+Although there is around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.
+Compared to the 10000+ words of the Regulations and Guidelines, it should be pretty easy to handle ;)
 
-To activate a locale:
-- Add the locale to the enabled locales (in `controllers/application_controller.rb` once we've fixed #595)
-- Activate the `moment` locale in the `assets/javascripts/application.js` (see the 'fr' example)
+You don't need knowledge about git, github, or anything about the website internals to be able to translate the website.
+However it will be easier for you if you are already familiar with the public parts of the WCA website!
 
-You can check missing translations by running `i18n-tasks missing` in the `WcaOnRails` directory.
-5 translations are expected to be missing (those under 'datepicker' or 'timepicker') for every language but english.
+Everything is stored in one big file per language that is called a "locale file", it's equivalent to a dictionary.
+We have a dedicated application to help you with the translation process ("Internationalize", with a tutorial in the second part of this page), and basically you can just email the software team the resulting locale file after the translation, with your language name in your language.
+
+If you know how to submit a pull-request (PR), feel free to do so :)
+(TODO: add a link to an example commit on how to activate a locale when we have one)
+
+If you have any question or feedback about this, feel free to contact the software team!
 
 ## Dealing with special keys
 
+Before you rush into the application to happily translate the locale file, here is some basic information about how translations work, **please read them carefuly**!
+
+When we want to output a translated sentence (also know as *string*) on the website, we use a reference *key* that is then used by our application to get the actual text in the language of the user, if available.
+For example if we want to show the title of the Competitions index page, we use the key `competitions.index.title` that then gets replaced by "Competitions" if the language is English, or "Compétitions" if the language is French.
+
+Most of the keys need translation as simple as that, however some of them are slightly more complicated and are worth explaining.
+There is basically 3 things you need to be careful about, and they are described in the next 3 subsections.
+
 ### Using variables
+
+Sometimes translated strings contain variables. For example let's look at the waiting list message displayed when your registration at a competition is pending:
+
+```yaml
+waiting_list: "You are currently number %{i} of %{n} on the waiting list."
+```
+
+In this example, `%{i}` will be replaced by your position in the waiting list, and `%{n}` will be replaced by the total number of people in the waiting list.
+When translating this you can move them around to where it fits best your language, just remember to use them ;)
+
+Just putting here the French translation to display an example:
+
+```yaml
+waiting_list: "Votre inscription est en attente, vous êtes en position %{i} sur %{n}."
+```
+
 
 ### Using html
 
-todo
+Sometimes translated strings will contain html (this is the language used to format text in your browser). It's usually used on a specific part of the sentence, so please keep the html on the same part of your translation.
+For example the hint about name given to a user when registering is the following:
+
+```yaml
+name: "Enter your full name correctly, for example <strong>Stefan Pochmann</strong>. Not sloppily like <strong>s pochman</strong>."
+```
+
+Here `<strong></strong>` is use to put the examples in bold, when translating the string please also use `<strong></strong>` on your example names.
+On this particular example, you should also feel free to edit the examples to what make most sense in your language/culture.
+For example in France the capitalization mistake **Stefan POCHMANN** is more present than others, so the French translation looks like:
+
+```yaml
+name: "Entrez votre nom complet correctement, par exemple <strong>Stefan Pochmann</strong>. Pas négligemment comme <strong>s pochman</strong> ou <strong>Stefan POCHMAN</strong>."
+```
+
+Note: some strings may contain both variables and html.
+Here is an example with the registrations opening message:
+
+```yaml
+will_open_html: "Registration will open in <strong>%{days}</strong> on %{time}."
+```
+
+
 
 ### Dealing with pluralization
 
-todo
+The last tricky kind of keys is the one used to pluralize words.
+Pluralization rules depend entirely on the language, so the website has a flexible approach to handle it; lets take the example of the pluralization of "day(s)", which has the key `days`:
+
+```yaml
+days:
+  one: "1 day"
+  other: "%{count} days"
+```
+
+In English, if the number of days is "1", you want to display "1 day", otherwise you want to display "%{count} days", with `count` being replaced by the actual number of days.
+
+But in other languages the rule may be different, for example the same key in French looks like this:
+
+```yaml
+days:
+  zero: "0 jour"
+  one: "1 jour"
+  other: "%{count} jours"
+```
+(we don't pluralize "word" if there is no "word")
 
 
-## The Internationalizer
+So basically you should be able to adapt these kind of keys to your language!
+
+However the application helping you with the translation process doesn't have support for this (yet!), so if you encounter troubles with these kind of keys please leave them alone: you can edit them manually after you've exported the resulting translation file! (and we can help you with that if needed)
+
+
+
+## "Internationalize"
+
+"[Internationalize](http://internationalize.herokuapp.com/)" is a small application written by Jonatan to help through the translation of the website locale file.
+
+Here is a small tutorial/walk-through for the features you will most likely use.
 
 ### Getting started
 
-todo: a small walkthrough
+Go on the [website](http://internationalize.herokuapp.com/) of the application and sign up there.
 
+When signed in, you should be able to create a new translation by clicking on "New translation":
+
+![new translation view](http://i.imgur.com/Q8Gb9ua.png)
+
+Here are the descriptions of the field:
+
+1- The name of your translation, anything really
+2- The base locale code, in our case it will always be "en".
+3- The locale code for the language you're translating (see [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), the "639-1" column). It may be completed if your language is based on another one (eg: "pt" is used for Portuguese, "pt-BR" is used for Brazilian Portuguese).
+4- The url of the file you're translating, in our case we use "https://raw.githubusercontent.com/thewca/worldcubeassociation.org/master/WcaOnRails/config/locales/en.yml" as it will always point to the most up-to-date version of the English locale.
+5- The url of the locale file in the target language. If your language doesn't exist yet on the website **leave it empty**! If you're updating an existing translation, you can import the work done until now by specifying the locale url (change "en" by your locale code in the link used for 4).
+
+Click create once, and you should see your newly created translation under "My Translations". Click on it to start the translation process.
+
+You should now be on the translate view:
+
+![translate view](http://i.imgur.com/91O6zvO.png)
+
+Some description:
+
+1- Status bar
+2- The current key hierarchy in the file, the last name is the name of the key!
+3- A message about the context in which the key is used on the website.
+4- The original English value.
+5- This is where you work and put the translation in ;)
+6- Click "save" to save the current translation and proceed to the next one.
+7- If you're unsure about how to translate the key or want to translate it later you can skip it.
+8- If you want to keep the English version (such as for "WCA ID" for example), please use this button and do **not** skip the key.
+
+Basically you can enter your translation and press "enter": it will have the same effect as the "save" button and keep the focus on the "translation" field. That way you can "translate, enter; translate, enter;..." and make the whole process very fast!
+
+If you want to change the translation for a key you already translated you can use the "Browse" view:
+
+![browse view](http://i.imgur.com/cl2Q5gk.png)
+
+For example the key hierarchy on the previous screen is "fr > countries > XA", so you can click on "countries" and find the "XA" key.
+
+When you're done translating (or at any time), you can download the resulting file through the menu:
+
+![menu view](http://i.imgur.com/6gOslqz.png)
+
+Then you just have to send it (with your language name in your language) to the software team and voilà!
+
+
+The website evolves rapidly, so you may want to keep the translation up to date regularly.
+The next subsection cover synchronization.
 
 ### Synchronizing/Updating a remote locale
 
-todo: describe why it's good and how to use it
+Right now we don't offer a mean to know if a particular locale is out of date, so the best you can do is synchronize every now and then.
 
+In the previous menu you can access the "Synchronize with the remote" feature.
+
+Before actually doing the sync, you will be prompted with a summary of the changes, and asked to resolve any conflict that may arise.
+Conflicts happen when an existing key has been modified in the English locale, after you translated it.
+For example the event names changed recently, and this is what I had when synchronizing the French locale:
+
+![sync view](http://i.imgur.com/f4XK9Tx.png)
+
+If any key has been added, you need to go back to the translation process!
+
+
+## Bonus: Translating non WCA-specific parts of the application
+
+Some of the content is provided by external modules (such as some error messages, or the sign in/up system), most of these modules already have their own translation, so basically you shouldn't have anything to do here.
+
+If you don't plan on opening a PR, please skip the next information and we'll be happy to do this for you!
+
+Here is where you can get the additional modules' translation:
+ - `time_will_tell`: it's the component used to display date ranges, such as on the competitions index page. There is no locale available, so if you want to translate these too, you need to take [this](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/config/locales/time_will_tell.en.yml) file, translate it, and include the translation in your PR.
+ - `carrierwave`: it's the tool used to update profile pictures. There is plenty of locales already available [here](https://github.com/carrierwaveuploader/carrierwave-i18n/blob/3046d86ef580d449ea6ad70aab05db22276da01c/rails/locales). Pick the one for your language, edit the key names containing "whitelist" or "blacklist" to "white_list" or "black_list" (respectively), and include it in your PR.
+ - `momentjs`: it's the component used to display a calendar when one have to fill in a date. Here again plenty of locales are available, so you just need to activate your language in [this](https://github.com/thewca/worldcubeassociation.org/blob/34d46d3f0ed022ec20a84d6d6241853f05495b71/WcaOnRails/app/assets/javascripts/application.js#L27-L28) file (just as I did with the French one).
+
+## Bonus: Dev notes
+
+Just skip this part if you don't intend to mess with i18n internal in the website.
+
+To activate a locale:
+- Add the locale with the language information to the available locales (in `WcaOnRails/config/locales/locales.rb`)
+- Activate the `moment` locale in the `WcaOnRails/app/assets/javascripts/application.js` (see the 'fr' example)
+
+You can check missing translations by running `i18n-tasks missing` in the `WcaOnRails` directory.
+
+5 translations are expected to be missing (those under 'datepicker' or 'timepicker') for every language but English.
 

@@ -24,8 +24,8 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 3. Deploy your code to the production server: `ssh -A cubing@worldcubeassociation.org worldcubeassociation.org/scripts/deploy.sh pull_latest rebuild_regs rebuild_rails`. (you can get the ssh password over on our [secrets doc](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY/), feel free to run `ssh-copy-id` so you can do passwordless SSH in the future. If this feels unnecessary to you, it is, please check out [issue #989](https://github.com/thewca/worldcubeassociation.org/issues/989)).
   - Note: This command needs to be run twice in the event `deploy.sh` changes. See https://github.com/thewca/worldcubeassociation.org/issues/651.
 4. Run any migrations if necessary.
-  - To check if there are any pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate:status`
-  - To run all pending migrations: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate`
-  - Restart the application after migrations: `~/worldcubeassociation.org @production> ./scripts/deploy.sh restart_app`
-5. Run chef if necessary: `sudo chef-solo -o 'role[wca]' -l debug -L /tmp/chef-debug.log`. The `-l` and `-L` options are for debugging, it might be nice to have a log of what happened in case it didn't do what we expected.
+  - To check if there are any pending migrations, run the following on our production server: `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate:status`
+  - To run all pending migrations, run the following on our production server:  `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate`
+  - To restart the application after migrations, run the following on our production server:  `~/worldcubeassociation.org @production> ./scripts/deploy.sh restart_app`
+5. Run chef if necessary, with the following command on our production server: `sudo chef-solo -o 'role[wca]' -l debug -L /tmp/chef-debug.log`. The `-l` and `-L` options are for debugging, it might be nice to have a log of what happened in case it didn't do what we expected.
 6. Depending on the nature of this change, send an email to the relevant parties. Always cc software@ when emailing other teams. **In particular, the Board would like to be notified of all non trivial UI changes.**

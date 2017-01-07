@@ -12,6 +12,12 @@
 * [Bonus: Translating non WCA-specific parts of the application](#bonus-translating-non-wca-specific-parts-of-the-application)
 * [Bonus: Dev notes](#bonus-dev-notes)
 
+## WIP Translations
+
+Some translations have already been started, here are the current work in progress we are aware of:
+- Chinese (@Baiqiang)
+- Spanish (European, @Luis-J-Ianez)
+
 ## General notes
 
 Although there are around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.

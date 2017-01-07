@@ -61,6 +61,7 @@ Just putting here the French translation to display an example:
 waiting_list: "Votre inscription est en attente, vous êtes en position %{i} sur %{n}."
 ```
 
+As you can see, the variable names (`i` and `n`) stay the same: please **do not** change the variable name!
 
 ### Using html
 

@@ -18,6 +18,8 @@ Some translations have already been started, here are the current work in progre
 - Chinese (@Baiqiang)
 - Spanish (European, @Luis-J-Ianez)
 
+You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
+
 ## General notes
 
 Although there are around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.

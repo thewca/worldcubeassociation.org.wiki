@@ -131,7 +131,7 @@ Go on the [website](http://internationalize.herokuapp.com/) of the application a
 
 When signed in, you should be able to create a new translation by clicking on "New translation":
 
-![new translation view](http://i.imgur.com/Q8Gb9ua.png)
+![new translation view](http://i.imgur.com/t1d70sK.png)
 
 Here are the descriptions of the field:
 
@@ -140,6 +140,7 @@ Here are the descriptions of the field:
 3. The locale code for the language you're translating (see [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), the "639-1" column). It may be completed if your language is based on another one (eg: "pt" is used for Portuguese, "pt-BR" is used for Brazilian Portuguese).
 4. The url of the file you're translating, in our case we use "https://raw.githubusercontent.com/thewca/worldcubeassociation.org/master/WcaOnRails/config/locales/en.yml" as it will always point to the most up-to-date version of the English locale.
 5. The url of the locale file in the target language. If your language doesn't exist yet on the website **leave it empty**! If you're updating an existing translation, you can import the work done until now by specifying the locale url (change "en" by your locale code in the link used for 4).
+6. If the generated file should contain include hashes of the original keys. **Keep it checked!** It will enable the website to display accurate information about the translation status in the [server status](https://www.worldcubeassociation.org/server-status) page :)
 
 Click create once, and you should see your newly created translation under "My Translations". Click on it to start the translation process.
 
@@ -178,9 +179,10 @@ The next subsection covers synchronization.
 
 ### Synchronizing/Updating a remote locale
 
-Right now we don't offer a mean to know if a particular locale is out of date, so the best you can do is synchronize every now and then.
+The website has a [server status](https://www.worldcubeassociation.org/server-status) page, where you can find precise information about translations.
+It displays *missing* keys (that have been added after the last translation), as well as *outdated* keys (that have been changed in English since the last translation).
 
-In the previous menu you can access the "Synchronize with the remote" feature.
+To synchronize your translation with the English one, you can use the "Synchronize with the remote" feature, which is available in the menu displayed in the image above.
 
 Before actually doing the sync, you will be prompted with a summary of the changes, and asked to resolve any conflict that may arise.
 Conflicts happen when an existing key has been modified in the English locale, after you translated it.

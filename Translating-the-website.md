@@ -218,3 +218,17 @@ You can check missing translations by running `i18n-tasks missing` in the `WcaOn
 
 5 translations are expected to be missing (those under 'datepicker' or 'timepicker') for every language but English.
 
+### Translations status on the server status page.
+
+We display the status of each translation on the [server-status](https://www.worldcubeassociation.org/server-status) page.
+We determine if translation are outdated by looking at the hash of the original value attached to them; the Internationalize app adds an "original_hash" comment, containing the first 7 chars of the sha1 sum of the original value:
+```yaml
+pt-BR:
+  countries:
+    #original_hash: 3f8c9de
+    XA: Múltiplos Países (Ásia)
+    #original_hash: 090f3ce
+    XE: Múltiplos Países (Europa)
+```
+
+On the status page we compare the hash value of the key to the one computed with the current English text for the same key, if they don't match the translation is outdated.

@@ -14,9 +14,12 @@
 
 ## WIP Translations
 
-Some translations have already been started, here are the current work in progress we are aware of:
+Some translations have already been started, and even finished, here are the current works in progress we are aware of:
 - Chinese (@Baiqiang)
 - Spanish (European, @Luis-J-Ianez)
+- Polish (@jonatanklosko)
+- Portuguese-Brazilian (@pedrosino)
+- French (@viroulep)
 
 You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
 
@@ -94,7 +97,7 @@ will_open_html: "Registration will open in <strong>%{days}</strong> on %{time}."
 ### Dealing with pluralization
 
 The last tricky kind of keys is the one used to pluralize words.
-Pluralization rules depend entirely on the language, so the website has a flexible approach to handle it; lets take the example of the pluralization of "day(s)", which has the key `days`:
+Pluralization rules depend entirely on the language, so the website has a flexible approach to handle it (and knows how to handle it for every language); lets take the example of the pluralization of "day(s)", which has the key `days`:
 
 ```yaml
 days:
@@ -114,11 +117,7 @@ days:
 ```
 (we don't pluralize "word" if there is no "word")
 
-
-So basically you should be able to adapt these kind of keys to your language!
-
-However the application helping you with the translation process doesn't have support for this (yet!), so if you encounter troubles with these kind of keys please leave them alone: you can edit them manually after you've exported the resulting translation file! (and we can help you with that if needed)
-
+In Jonatan's application such keys are detected and it will automatically enforce the correct set of keys to be used, based on the target language.
 
 
 ## "Internationalize"

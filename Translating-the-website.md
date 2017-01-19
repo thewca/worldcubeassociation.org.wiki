@@ -193,6 +193,17 @@ For example the event names changed recently, and this is what I had when synchr
 
 If any key has been added, you need to go back to the translation process!
 
+### A note about pluralization
+
+As you will see by using the app, the keys used for the pluralization of a word or a sentence are enforced based on the target language.
+There is one specificity that is worth knowing: the key `zero` is always required!
+In some case it's nicer to be able to override the default value with a nicer "zero" case, eg use "no objects" instead of "0 objects". This is an optional key in the website framework, however we made it required in the app, because it was way easier for us.
+This will lead to some confusing cases:
+![plural view](http://i.imgur.com/3YdZyJY.png)
+
+In this particular case, it makes absolutely no sense to provide a `zero` key, since the message is never displayed if there is no registration.
+In such cases you can just copy the value of the `other` key.
+There is a bunch of them, sorry for this!
 
 ## Bonus: Translating non WCA-specific parts of the application
 

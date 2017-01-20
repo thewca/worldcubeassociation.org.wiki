@@ -37,7 +37,7 @@ Everything is stored in one big file per language that is called a "locale file"
 We have a dedicated application to help you with the translation process ("Internationalize", with a tutorial in the second part of this page), and basically you can just email the software team the resulting locale file after the translation, with your language name in your language.
 
 If you know how to submit a pull-request (PR), feel free to do so :)
-(TODO: add a link to an example commit on how to activate a locale when we have one)
+[Here](https://github.com/thewca/worldcubeassociation.org/pull/1105) is an example of such PR.
 
 If you have any questions or feedback about this, feel free to contact the software team!
 

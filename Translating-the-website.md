@@ -23,6 +23,7 @@ Some translations have already been started, and even finished, here are the cur
 - French (@viroulep)
 - Korean (Ilkyoo)
 - Italian (Matteo Colombo)
+- Russian (@Claster)
 
 You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
 

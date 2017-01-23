@@ -17,13 +17,14 @@
 
 Some translations have already been started, and even finished, here are the current works in progress we are aware of:
 - Chinese (@Baiqiang)
-- Spanish (European, @Luis-J-Ianez)
+- Dutch (Ron van Bruchem)
+- French (@viroulep)
+- Italian (Matteo Colombo)
+- Korean (Ilkyoo)
 - Polish (@jonatanklosko)
 - Portuguese-Brazilian (@pedrosino)
-- French (@viroulep)
-- Korean (Ilkyoo)
-- Italian (Matteo Colombo)
 - Russian (@Claster)
+- Spanish (European, @Luis-J-Ianez)
 
 You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
 

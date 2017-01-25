@@ -8,8 +8,6 @@ Select Ubuntu 14.04: ![](http://i.imgur.com/lLkM8og.png)
 
 Select t2.medium and click Next: Configure Instance Details ![](http://i.imgur.com/qqRV8tY.png)
 
-OLD m3.medium: ![](http://i.imgur.com/wN6vIBd.png)
-
 Click Next: Add Storage: ![](http://i.imgur.com/x7FwV78.png)
 
 Change size to 32 GiB and click Next: Tag Instance: ![](http://i.imgur.com/PDsw7jZ.png)

@@ -2,7 +2,7 @@
 
 # Policy for merging code
 
-Everyone (even the software team leader =)) must send in a PR for every change they make. If the PR addresses a critical issue, then you can merge it up immediately, but otherwise, you should wait for someone to comment with a LGTM before merging up your own PR.
+Everyone (even the software team leader =)) must send in a PR for every change they make. If the PR addresses a critical issue or [is just updating a translation](https://github.com/thewca/worldcubeassociation.org/pull/1144#issuecomment-275124727), then you can merge it up immediately, but otherwise, you should wait for someone to comment with a LGTM before merging up your own PR.
 
 If you're not getting a LGTM, but you have responded to all the comments on your PR, please use your best judgement how to proceed. Two reasonable ways to handle this:
 

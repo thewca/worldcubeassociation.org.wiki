@@ -85,9 +85,9 @@ Then restart nginx:
 
 Log in to domains.google.com using the credentials from the secret doc.
 
-Click on Configure DNS for worldcubeassociation.org: ![](http://i.imgur.com/o7wLsc4.png)
+Click on Configure DNS for worldcubeassociation.org: http://i.imgur.com/NhqPTUM.png
 
-Change the DNS for both the naked domain: ![](http://i.imgur.com/XdQzcPI.png).
+Change the DNS for the naked domain: ![](http://i.imgur.com/XdQzcPI.png).
 
 ## Step 5 (update EC2 descriptions on AWS, track DNS, email software@, and terminate macky)
 

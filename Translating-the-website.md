@@ -19,6 +19,7 @@ Some translations have already been started, and even finished, here are the cur
 - Chinese (@Baiqiang)
 - Dutch (Ron van Bruchem)
 - French (@viroulep)
+- German (Gregor Billing)
 - Italian (Matteo Colombo)
 - Korean (Ilkyoo)
 - Polish (@jonatanklosko)

@@ -20,7 +20,7 @@ Some translations have already been started, and even finished, here are the cur
 - Dutch (Ron van Bruchem)
 - French (@viroulep)
 - German (Gregor Billing)
-- Italian (Matteo Colombo)
+- Italian (@MatteoColombo)
 - Korean (Ilkyoo)
 - Polish (@jonatanklosko)
 - Portuguese-Brazilian (@pedrosino)

@@ -202,7 +202,7 @@ If any key has been added, you need to go back to the translation process!
 After you're done with filling the missing parts, follow these steps:
 
 1. Copy the YAML file that the app generates. The most efficient way of doing this is clicking on the menu icon and selecting "Show raw", then you can just click "Copy to clipboard". No need for downloading a file.
-2. Go to this page: https://www.worldcubeassociation.org/edit-translation (that's the thing!). Select your locale and paste the copied file content.
+2. Go to this page: https://www.worldcubeassociation.org/edit-translation. Select your locale and paste the copied file content.
 3.Click the button.
 
 This automatically creates a Pull Request on GitHub, and after all necessary automatic checks passes, someone from the Software Team merges this and it comes live with the next deployment.

@@ -199,7 +199,7 @@ For example the event names changed recently, and this is what I had when synchr
 
 If any key has been added, you need to go back to the translation process!
 
-After you're done with filling the missing parts, follow those steps:
+After you're done with filling the missing parts, follow these steps:
 
 1. Copy the YAML file that the app generates. The most efficient way of doing this is clicking on the menu icon and selecting "Show raw", then you can just click "Copy to clipboard". No need for downloading a file.
 2. Go to this page: https://www.worldcubeassociation.org/edit-translation (that's the thing!). Select your locale and paste the copied file content.

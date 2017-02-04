@@ -17,6 +17,7 @@
 
 Some translations have already been started, and even finished, here are the current works in progress we are aware of:
 - Chinese (@Baiqiang)
+- Danish (Daniel Edgal)
 - Dutch (Ron van Bruchem)
 - French (@viroulep)
 - German (Gregor Billing)
@@ -24,6 +25,7 @@ Some translations have already been started, and even finished, here are the cur
 - Korean (Ilkyoo)
 - Polish (@jonatanklosko)
 - Portuguese-Brazilian (@pedrosino)
+- Portuguese-European (@cubizh)
 - Russian (@Claster)
 - Spanish (European, @Luis-J-Ianez)
 

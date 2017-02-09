@@ -17,6 +17,7 @@
 
 Some translations have already been started, and even finished, here are the current works in progress we are aware of:
 - Chinese (@Baiqiang)
+- Croatian (Dominik Vidaković)
 - Danish (Daniel Edgal)
 - Dutch (Ron van Bruchem)
 - French (@viroulep)
@@ -27,6 +28,8 @@ Some translations have already been started, and even finished, here are the cur
 - Portuguese-Brazilian (@pedrosino)
 - Portuguese-European (@cubizh)
 - Russian (@Claster)
+- Slovakian (Anton Mozola)
+- Slovenian (Jernej Omulec)
 - Spanish (European, @Luis-J-Ianez)
 
 You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.

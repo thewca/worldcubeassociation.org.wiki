@@ -14,4 +14,4 @@ The unknowns are all pretty minor (less than $50 per year) expenses.
 
 We could also investigate other cloud service providers. For example, DigitalOcean might actually be cheaper for our purposes.
 
-** When worldcubeassociation.org is run by a nonprofit, we'll be able to get free-for-nonprofits versions of various services. In particular, I am interested in New Relic and Google Apps (the latter would allow us to automate membership of our various mailing lists, such as board@ and delegates@).
+When worldcubeassociation.org is run by a nonprofit, we'll be able to get free-for-nonprofits versions of various services. In particular, I am interested in New Relic and Google Apps (the latter would allow us to automate membership of our various mailing lists, such as board@ and delegates@).

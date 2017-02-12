@@ -12,6 +12,6 @@ The unknowns are all pretty minor (less than $50 per year combined) expenses.
 
 *We could potentially save a lot of money by getting a reserved instance (instead of on demand), but that does lock us into that particular instance for one or three years.
 
-We could also investigate other cloud service providers. For example, DigitalOcean might actually be cheaper for our purposes.
+We could also investigate other cloud service providers (but we'd need to find a good alternative to Amazon SES). For example, DigitalOcean might actually be cheaper for our purposes.
 
 When worldcubeassociation.org is run by a nonprofit, we'll be able to get free-for-nonprofits versions of various services. In particular, I am interested in New Relic and Google Apps (the latter would allow us to automate membership of our various mailing lists, such as board@ and delegates@).

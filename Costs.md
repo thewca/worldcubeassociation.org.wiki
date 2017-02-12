@@ -8,7 +8,7 @@ Current expenses:
 - **Google Domains**: ??
 - **HTTPS**: ??
 
-The unknowns are all pretty minor (less than $50 per year combined) expenses.
+The unknowns are all pretty minor (they all add up to less than $50 per year) expenses.
 
 *We could potentially save a lot of money by getting a reserved instance (instead of on demand), but that does lock us into that particular instance for one or three years.
 

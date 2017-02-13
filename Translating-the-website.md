@@ -18,6 +18,7 @@
 Some translations have already been started, and even finished, here are the current works in progress we are aware of:
 - Chinese (@Baiqiang)
 - Croatian (Dominik Vidaković)
+- Czech (Kristýna Vaštová)
 - Danish (Daniel Edgal)
 - Dutch (Ron van Bruchem)
 - French (@viroulep)

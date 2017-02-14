@@ -1,6 +1,8 @@
 
 ## Table of Contents
 
+* [Existing translations](#existing-translations)
+* [WIP translations](#wip-translations)
 * [General notes](#general-notes)
 * [Dealing with special keys](#dealing-with-special-keys)
    * [Using variables](#using-variables)
@@ -13,27 +15,37 @@
 * [Bonus: Translating non WCA-specific parts of the application](#bonus-translating-non-wca-specific-parts-of-the-application)
 * [Bonus: Dev notes](#bonus-dev-notes)
 
+## Existing translations
+You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
+
+| Language | Translator | GitHub Account |
+| -------- | ---------- | -------------- |
+| Chinese-Simplified | Baiqiang Dong | @Baiqiang |
+| Chinese-Traditional | Rui-Jun |
+| Croatian | Dominik Vidaković |
+| Danish | Daniel Edgal |
+| Dutch | Ron van Bruchem |
+| French | Philippe Virouleau | @viroulep |
+| German | Gregor Billing |
+| Hungarian | Niki Placskó |
+| Italian | Matteo Colombo | @MatteoColombo |
+| Japanese | Kotaro Terada |
+| Polish | Jonatan Kłosko | @jonatanklosko |
+| Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |
+| Portuguese-European | António Gomes | @cubizh |
+| Russian | Oleg Gritsenko | @Claster |
+| Spanish-European | Luis J. Iáñez | @Luis-J-Ianez |
+
 ## WIP Translations
 
-Some translations have already been started, and even finished, here are the current works in progress we are aware of:
-- Chinese (@Baiqiang)
-- Croatian (Dominik Vidaković)
-- Czech (Kristýna Vaštová)
-- Danish (Daniel Edgal)
-- Dutch (Ron van Bruchem)
-- French (@viroulep)
-- German (Gregor Billing)
-- Italian (@MatteoColombo)
-- Korean (Ilkyoo)
-- Polish (@jonatanklosko)
-- Portuguese-Brazilian (@pedrosino)
-- Portuguese-European (@cubizh)
-- Russian (@Claster)
-- Slovakian (Anton Mozola)
-- Slovenian (Jernej Omulec)
-- Spanish (European, @Luis-J-Ianez)
+Some translations have already been started, here are the current works in progress we are aware of:
 
-You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
+| Language | Translator |
+| -------- | ---------- |
+| Czech | Kristýna Vaštová |
+| Korean | Ilkyoo Choi |
+| Slovakian | Anton Mozola |
+| Slovenian | Jernej Omulec |
 
 ## General notes
 

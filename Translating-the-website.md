@@ -204,7 +204,7 @@ The next subsection covers synchronization.
 
 ### Synchronizing/Updating a remote locale
 
-The website has a [server status](https://www.worldcubeassociation.org/server-status) page, where you can find precise information about translations.
+The website has a [translations status](https://www.worldcubeassociation.org/translations/status) page, where you can find precise information about translations.
 It displays *missing* keys (that have been added after the last translation), as well as *outdated* keys (that have been changed in English since the last translation).
 
 To synchronize your translation with the English one, you can use the "Synchronize with the remote" feature, which is available in the menu displayed in the image above.

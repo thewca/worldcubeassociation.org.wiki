@@ -16,7 +16,7 @@
 * [Bonus: Dev notes](#bonus-dev-notes)
 
 ## Existing translations
-You can track the status of the existing translations on the [server status](https://www.worldcubeassociation.org/server-status) page.
+You can track the status of the existing translations on the [translations status](https://www.worldcubeassociation.org/translations/status) page.
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |

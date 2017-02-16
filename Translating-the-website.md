@@ -263,7 +263,7 @@ You can check missing translations by running `i18n-tasks missing` in the `WcaOn
 
 ### Translations status internals
 
-We display the status of each translation on the [server-status](https://www.worldcubeassociation.org/server-status) page.
+We display the status of each translation on the [translations status](https://www.worldcubeassociation.org/translations/status) page.
 We determine if translations are outdated by looking at the hash of the original value attached to them; the Internationalize app adds an "original_hash" comment, containing the first 7 chars of the sha1 sum of the original value:
 ```yaml
 pt-BR:

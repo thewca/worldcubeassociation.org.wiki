@@ -34,6 +34,7 @@ You can track the status of the existing translations on the [translations statu
 | Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |
 | Portuguese-European | António Gomes | @cubizh |
 | Russian | Oleg Gritsenko | @Claster |
+| Slovenian | Jernej Omulec |
 | Spanish-European | Luis J. Iáñez | @Luis-J-Ianez |
 
 ## WIP Translations
@@ -45,7 +46,6 @@ Some translations have already been started, here are the current works in progr
 | Czech | Kristýna Vaštová |
 | Korean | Ilkyoo Choi |
 | Slovakian | Anton Mozola |
-| Slovenian | Jernej Omulec |
 
 ## General notes
 

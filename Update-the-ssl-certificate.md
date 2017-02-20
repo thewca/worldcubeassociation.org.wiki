@@ -1,3 +1,5 @@
+## Production
+
 * Choose between changing the private key or not
  * If you want to generate a new one, use `openssl genrsa -out /path/to/new/private.key 4096`
 * Generate a Certificate Signing Request (CSR) : `openssl req -new -sha256 -key /path/to/private.key -out /path/to/new.csr`
@@ -14,3 +16,11 @@
 * Go to https://www.worldcubeassociation.org and check that the new cert is working!
 
 One day we'll use letsencrypt and all that sh*t will be done automagically.
+
+## Staging
+
+```
+~ @staging> letsencrypt/letsencrypt-auto 
+Updating letsencrypt and virtual environment dependencies...
+...
+```

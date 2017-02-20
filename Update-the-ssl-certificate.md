@@ -47,4 +47,12 @@ Changes required to /etc/nginx/conf.d/worldcubeassociation.org:
 [Mon Feb 20 18:22:34 UTC 2017] Your cert key is in  /home/cubing/.acme.sh/staging.worldcubeassociation.org/staging.worldcubeassociation.org.key 
 [Mon Feb 20 18:22:34 UTC 2017] The intermediate CA cert is in  /home/cubing/.acme.sh/staging.worldcubeassociation.org/ca.cer 
 [Mon Feb 20 18:22:34 UTC 2017] And the full chain certs is there:  /home/cubing/.acme.sh/staging.worldcubeassociation.org/fullchain.cer
+
+
+~/worldcubeassociation.org/secrets @staging> mv staging.worldcubeassociation.org.key staging.worldcubeassociation.org.key.expired
+~/worldcubeassociation.org/secrets @staging> mv staging.worldcubeassociation.org.chained.crt staging.worldcubeassociation.org.chained.crt.expired
+~/worldcubeassociation.org/secrets @staging> ln -s /home/cubing/.acme.sh/staging.worldcubeassociation.org/fullchain.cer staging.worldcubeassociation.org.chained.crt
+~/worldcubeassociation.org/secrets @staging> ln -s /home/cubing/.acme.sh/staging.worldcubeassociation.org/staging.worldcubeassociation.org.key staging.worldcubeassociation.org.key
+~/worldcubeassociation.org/secrets @staging> sudo nginx -s reload
+
 ```

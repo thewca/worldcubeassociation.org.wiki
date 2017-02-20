@@ -19,8 +19,32 @@ One day we'll use letsencrypt and all that sh*t will be done automagically.
 
 ## Staging
 
+### One time setup of acme.sh
 ```
-~ @staging> letsencrypt/letsencrypt-auto 
-Updating letsencrypt and virtual environment dependencies...
+~ @staging> curl https://get.acme.sh | sh
+```
+
+Changes required to /etc/nginx/conf.d/worldcubeassociation.org:
+```
 ...
+  # Deny access to dotfiles and dotfolders.
+  location ~ /\. {
+    deny all;
+  }
+
+  # Override above rule for HTTPS certificate renewal.
+  location ^~ /.well-known/ {
+    allow all;
+  }
+...
+```
+
+### Running acme.sh
+```
+~ @staging> acme.sh --issue -d staging.worldcubeassociation.org -w /home/cubing/worldcubeassociation.org/WcaOnRails/public
+...
+[Mon Feb 20 18:22:34 UTC 2017] Your cert is in  /home/cubing/.acme.sh/staging.worldcubeassociation.org/staging.worldcubeassociation.org.cer 
+[Mon Feb 20 18:22:34 UTC 2017] Your cert key is in  /home/cubing/.acme.sh/staging.worldcubeassociation.org/staging.worldcubeassociation.org.key 
+[Mon Feb 20 18:22:34 UTC 2017] The intermediate CA cert is in  /home/cubing/.acme.sh/staging.worldcubeassociation.org/ca.cer 
+[Mon Feb 20 18:22:34 UTC 2017] And the full chain certs is there:  /home/cubing/.acme.sh/staging.worldcubeassociation.org/fullchain.cer
 ```

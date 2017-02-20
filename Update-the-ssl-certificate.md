@@ -56,3 +56,6 @@ Changes required to /etc/nginx/conf.d/worldcubeassociation.org:
 ~/worldcubeassociation.org/secrets @staging> sudo nginx -s reload
 
 ```
+
+TODO: chef-ify allowing the `.well-known` directory.
+TODO: figure out how to get acme.sh to write into our secrets directory.

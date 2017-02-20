@@ -3,7 +3,7 @@
 * Generate a Certificate Signing Request (CSR) : `openssl req -new -sha256 -key /path/to/private.key -out /path/to/new.csr`
 * Register on your favorite SSL cert provider (I have chosen WoSign)
 * Ask for a new cert : 
- * Validate you own the domain (I have chosen to validate that by email : they sent an email to admin@worldcubeassociaiton.org)
+ * Validate you own the domain (I have chosen to validate that by email : they sent an email to admin@worldcubeassociation.org)
  * Use the generated CSR to get the new cert
 * Download the new cert directly to the server (using wget) or make sure nobody could access it if it's download to your own computer (encrypted drives...)
 * Make sure you have the correct chain : the "bundle" or "chained" file must start with *our* cert, then the one ours is signed by (called intermediate or something), then the root certificate. Sometimes there are more than 3, follow your certificate provider instructions

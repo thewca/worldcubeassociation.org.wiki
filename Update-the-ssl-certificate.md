@@ -24,21 +24,6 @@ One day we'll use letsencrypt and all that sh*t will be done automagically.
 ~ @staging> curl https://get.acme.sh | sh
 ```
 
-Changes required to /etc/nginx/conf.d/worldcubeassociation.org:
-```
-...
-  # Deny access to dotfiles and dotfolders.
-  location ~ /\. {
-    deny all;
-  }
-
-  # Override above rule for HTTPS certificate renewal.
-  location ^~ /.well-known/ {
-    allow all;
-  }
-...
-```
-
 ### Running acme.sh
 ```
 ~ @staging> acme.sh --issue -d staging.worldcubeassociation.org -w /home/cubing/worldcubeassociation.org/WcaOnRails/public
@@ -57,5 +42,4 @@ Changes required to /etc/nginx/conf.d/worldcubeassociation.org:
 
 ```
 
-TODO: chef-ify allowing the `.well-known` directory.
 TODO: figure out how to get acme.sh to write into our secrets directory.

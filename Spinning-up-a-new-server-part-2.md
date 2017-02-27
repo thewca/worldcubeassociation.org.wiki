@@ -43,7 +43,7 @@ server {
   location / {
     ##### Useful to make sure the database doesn't change while we're moving the database to the new server.
     add_header Content-Type text/plain;
-    return 200 'Hang tight, we are spinning up a new server. Contact Jeremy Fleischman at jeremyfleischman@gmail.com if this lasts more than 10 minutes.';
+    return 200 'Hang tight, we are spinning up a new server. Contact the WCA Software Team at software@worldcubeassociation.org if this lasts more than 10 minutes.';
 
     ##### Uncomment the following when you've finished importing the database into feliks. Do not forget to update FELIKS_IP!
     #proxy_pass https://FELIKS_IP;

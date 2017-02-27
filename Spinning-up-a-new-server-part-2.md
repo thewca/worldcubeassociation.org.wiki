@@ -34,11 +34,6 @@ Edit `/etc/nginx/conf.d/worldcubeassociation.org.conf` on macky (the current pro
 TODO - set a higher [proxy_read_timeout](http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout) for [admin scripts](https://github.com/thewca/worldcubeassociation.org/blob/f856ef1b247bce58fc281270619bd14fa257185e/chef/site-cookbooks/wca/templates/worldcubeassociation.org.conf.erb#L146).
 
 ```
-upstream app {
-  # Path to Unicorn SOCK file
-  server unix:/tmp/unicorn.wca.sock fail_timeout=0;
-}
-
 server {
   server_name www.worldcubeassociation.org localhost;
 

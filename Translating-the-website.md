@@ -33,6 +33,7 @@ You can track the status of the existing translations on the [translations statu
 | Polish | Jonatan Kłosko | @jonatanklosko |
 | Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |
 | Portuguese-European | António Gomes | @cubizh |
+| Romanian | Teodor Toma |
 | Russian | Oleg Gritsenko | @Claster |
 | Slovenian | Jernej Omulec |
 | Spanish-European | Luis J. Iáñez | @Luis-J-Ianez |

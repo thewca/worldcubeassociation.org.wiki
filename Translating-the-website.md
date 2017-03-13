@@ -21,7 +21,7 @@ You can track the status of the existing translations on the [translations statu
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
 | Chinese-Simplified | Baiqiang Dong | @Baiqiang |
-| Chinese-Traditional | Rui-Jun |
+| Chinese-Traditional | Rui-Jun Liu |
 | Croatian | Dominik Vidaković |
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem |

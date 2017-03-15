@@ -1,7 +1,10 @@
 Current expenses:
 
 - **production server**: 1 AWS EC2 t2.medium instances on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
-- **staging server**: 1 AWS EC2 m3.medium instances on demand*, which comes out to $0.067 / hour * 24 hours / day * 30 days / month = $48.24 / month. (This should really get changed to a t2.medium, no one has taken the time to do this, though.)
+
+**NOTE** To deal with #1434, we've upgraded to a t2.large on demand*, which comes out to $0.094 / hour * 24 hours / day * 30 days / month = $67.68 / month.
+
+- **staging server**: 1 AWS EC2 t2.medium instances on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
 - **Tarsnap**: ??
 - **Amazon SES**: ??
 - **CloudFront CDN**: ??

@@ -77,6 +77,7 @@ Then restart nginx:
 ```
 
 - TODO - disable cron jobs on old server (`crontab -e`)
+- TODO - disable workers on old server (`sudo supervisorctl stop workers:*`)
 
 ## Step 4 (change DNS)
 

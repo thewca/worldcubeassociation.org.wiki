@@ -28,8 +28,6 @@ Right click on the instance and select "Connect". ![Connect to new instance](htt
 
 Copy the ssh command on the dialog box that appears. ![ssh command](http://i.imgur.com/iJH55WP.png)
 
-**NOTE: Due to [bug #1066](https://github.com/thewca/worldcubeassociation.org/issues/1066), you should run a database dump on the current production server *before* spinning up a new server.**
-
 Suffix that command with `-A 'sudo wget https://raw.githubusercontent.com/thewca/worldcubeassociation.org/master/scripts/wca-bootstrap.sh -O /tmp/wca-bootstrap.sh && sudo -E bash /tmp/wca-bootstrap.sh production'`. Don't forget the -A, it's important (you need to have ssh keys set up to access the current production server)! For example:
 
 ```

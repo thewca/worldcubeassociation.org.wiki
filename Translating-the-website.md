@@ -35,6 +35,7 @@ You can track the status of the existing translations on the [translations statu
 | Portuguese-European | António Gomes | @cubizh |
 | Romanian | Teodor Toma |
 | Russian | Oleg Gritsenko | @Claster |
+| Slovakian | Anton Mozola |
 | Slovenian | Jernej Omulec |
 | Spanish-European | Luis J. Iáñez | @Luis-J-Ianez |
 

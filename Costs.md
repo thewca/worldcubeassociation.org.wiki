@@ -1,9 +1,9 @@
 Current expenses:
 
-- **production server**: 1 AWS EC2 t2.medium instances on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
+- **production server**: 1 AWS EC2 t2.medium instance on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
 - **production database**: 1 AWS RDS db.t2.small, which comes out to $0.034 / hour * 24 hours / day * 30 days / month = $24.48 / month.
 
-- **staging server**: 1 AWS EC2 t2.medium instances on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
+- **staging server**: 1 AWS EC2 t2.medium instance on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
 - **Tarsnap**: ??
 - **Amazon SES**: ??
 - **CloudFront CDN**: ??

@@ -13,6 +13,8 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 
 **Do not merge up your code until you're ready to deploy it.**
 
+**If your code changes documented API in a backwards incompatible way (such as our [public database export](https://www.worldcubeassociation.org/results/misc/export.html)), email software-public@worldcubeassociation.org with a description of the changes.**
+
 **If your code contains a migration, please run it on staging before running it on production.**
 
 **PRs that have gone 3 months without activity are subject to being closed.**

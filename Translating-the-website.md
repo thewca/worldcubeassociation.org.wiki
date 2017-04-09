@@ -23,6 +23,7 @@ You can track the status of the existing translations on the [translations statu
 | Chinese-Simplified | Baiqiang Dong | @Baiqiang |
 | Chinese-Traditional | Rui-Jun Liu |
 | Croatian | Dominik Vidaković |
+| Czech | Kristýna Vaštová |
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem |
 | French | Philippe Virouleau | @viroulep |
@@ -45,7 +46,6 @@ Some translations have already been started, here are the current works in progr
 
 | Language | Translator |
 | -------- | ---------- |
-| Czech | Kristýna Vaštová |
 | Korean | Ilkyoo Choi |
 | Slovakian | Anton Mozola |
 

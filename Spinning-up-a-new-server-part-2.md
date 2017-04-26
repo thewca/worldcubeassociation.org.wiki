@@ -1,6 +1,6 @@
 # Passing the torch
 
-**TODO TODO TODO - Please note that as of https://github.com/thewca/worldcubeassociation.org/pull/1371, we're using Amazon RDS for our production database, which means that you don't need to any sort of database switchover when spinning up a new server. The directions below have not yet been updated to reflect that.**
+**TODO TODO TODO - Please note that as of https://github.com/thewca/worldcubeassociation.org/pull/1371, we're using Amazon RDS for our production database, which means that you don't need to do any sort of database switchover when spinning up a new server. The directions below have not yet been updated to reflect that.**
 
 **TODO TODO TODO - Furthermore, we now have an AWS Elastic IP (34.208.140.116) allocated for our server, so you should not have to change any DNS settings anymore. The directions below have not yet been updated to reflect that.**
 

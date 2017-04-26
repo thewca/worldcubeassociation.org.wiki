@@ -2,6 +2,8 @@
 
 **TODO TODO TODO - Please note that as of https://github.com/thewca/worldcubeassociation.org/pull/1371, we're using Amazon RDS for our production database, which means that you don't need to any sort of database switchover when spinning up a new server. The directions below have not yet been updated to reflect that.**
 
+**TODO TODO TODO - Furthermore, we now have an AWS Elastic IP (34.208.140.116) allocated for our server, so you should not have to change any DNS settings anymore. The directions below have not yet been updated to reflect that.**
+
 Once you've [spun up a new server](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-1), there's some work required to switch from the old server to the new one. To avoid confusion, I'm going to call the old server macky and the new server feliks. macky is currently the production server, and we've just spun up feliks. We want to spin down macky and replace it with feliks.
 
 1. Run a database dump on macky.

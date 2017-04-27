@@ -1,3 +1,5 @@
+** NOTE NOTE NOTE spinning up a server through the AWS web ui is tedius and error prone. We're experimenting with automating this part. See [this google doc](https://docs.google.com/document/d/1cq-4R0ERnK-dGNlkoG8gwKKjr5WecuXSppbSHQ0FI9s/edit#heading=h.eawdcyvr4oj9) **
+
 Log in to Amazon AWS using the link and credentials from the secrets doc.
 
 Click on EC2: ![](http://i.imgur.com/mMsJdEW.png)

@@ -41,5 +41,3 @@ If the rsync fails, make sure your ssh key is added to the agent by running `ssh
 After about 45 minutes, you should have a new server running. Proceed on to [Spinning up a new server part 2](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server-part-2).
 
 **NOTE** Due to [bug #687](https://github.com/thewca/worldcubeassociation.org/issues/687), you have to run `/home/cubing/worldcubeassociation.org/scripts/deploy.sh rebuild_rails` once to start up the delayed_job workers.
-
-**NOTE** Due to [bug #693](https://github.com/thewca/worldcubeassociation.org/issues/693), you have to compute auxiliary data at https://www.worldcubeassociation.org/results/admin/compute_auxiliary_data.php.

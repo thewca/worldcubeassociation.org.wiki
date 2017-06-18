@@ -1,4 +1,4 @@
 1. Add them to the Software Team on the WCA website: <https://www.worldcubeassociation.org/teams/2/edit>.
 2. Add them to the wca-admin@googlegroups.com Google Group: <https://groups.google.com/forum/#!managemembers/wca-admin/add>.
-3. Add them to the WCA Software Team GitHub team: <https://github.com/orgs/thewca/teams/wca-software-team>.
+3. Add them to the WCA Software Team GitHub team: <https://github.com/orgs/thewca/teams/software-team/>.
 4. Have them send out an introduction email to software@worldcubeassociation.org with a favorite Youtube video.

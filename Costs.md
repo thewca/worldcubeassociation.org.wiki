@@ -29,6 +29,6 @@ The rest behaves as you would expect
 
 some example decent configs are 
  - under time range put in some forcast
-![](blob:http://imgur.com/ab6ca504-8aa9-4541-ad41-91ad4f2e5ad0)
+![](http://i.imgur.com/5q1zDRR.png)
  - grouping costs by instance type
 ![](http://i.imgur.com/yC1GIPA.png)

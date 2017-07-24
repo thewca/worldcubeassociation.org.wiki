@@ -22,7 +22,7 @@ On the advanced options > include costs related to uncheck "Credits".
 The rest behaves as you would expect 
 
 some example decent configs are 
- - under time range put in some forcast
+ - under time range put in some forecast
 ![](http://i.imgur.com/5q1zDRR.png)
  - grouping costs by instance type
 ![](http://i.imgur.com/yC1GIPA.png)

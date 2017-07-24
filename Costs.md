@@ -1,20 +1,14 @@
 Current expenses:
 
-- **production server**: 1 AWS EC2 t2.medium instance on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
-- **production database**: 1 AWS RDS db.t2.small, which comes out to $0.034 / hour * 24 hours / day * 30 days / month = $24.48 / month.
+- **AWS** *
+- **Tarsnap**
+- **CloudFront CDN**
+- **Google Domains**
+- **HTTPS**
 
-- **staging server**: 1 AWS EC2 t2.medium instance on demand*, which comes out to $0.047 / hour * 24 hours / day * 30 days / month = $33.84 / month.
-- **Tarsnap**: ??
-- **Amazon SES**: ??
-- **CloudFront CDN**: ??
-- **Google Domains**: ??
-- **HTTPS**: ??
+The non-AWS expenses are all pretty minor (they all add up to less than $50 per year) expenses.
 
-The unknowns are all pretty minor (they all add up to less than $50 per year) expenses.
-
-*We could potentially save a lot of money by getting a reserved instance (instead of on demand), but that does lock us into that particular instance for one or three years.
-
-We could also investigate other cloud service providers (but we'd need to find a good alternative to Amazon SES). For example, DigitalOcean might actually be cheaper for our purposes.
+*We could potentially save some money by getting a reserved instance (instead of on demand), but that does lock us into that particular instance for one or three years. We could also investigate other cloud service providers (but we'd need to find a good alternative to Amazon SES). For example, DigitalOcean might actually be cheaper for our purposes.
 
 When worldcubeassociation.org is run by a nonprofit, we'll be able to get free-for-nonprofits versions of various services. In particular, I am interested in New Relic and Google Apps (the latter would allow us to automate membership of our various mailing lists, such as board@ and delegates@).
 

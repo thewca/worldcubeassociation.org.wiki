@@ -24,21 +24,22 @@ To get the contents of the database from June 12th, you can run the following co
 tarsnap -Oxf wca-backup-20170612_000909 secrets/wca_db/cubing.sql > /tmp/cubing.sql
 ```
 
-Now that you have this file the safest is probably to use it locally or on staging.
+Now that you have this file the safest is probably to use it locally (do not import it onto staging, or else the whole world will be able to access it via phpMyAdmin on staging!).
+
 Before moving the file to another machine it's best to tar it so that it shrinks to a reasonable size:
 ```bash
 /tmp @production> cd /tmp
 /tmp @production> tar -czvf cubing.sql.tar.gz cubing.sql
-/tmp @production> scp cubing.sql.tar.gz staging.worldcubeassociation.org:/tmp
-cubing.sql.tar.gz                                                       100%  140MB  28.0MB/s   00:05
 ```
 
-Over on staging now, you can extract the file and import it into a newly created database:
+Over on your laptop now, you can scp, extract the file and import it into a newly created database:
 
 ```bash
-/tmp @staging> tar xvf cubing.sql.tar.gz
+/tmp @yourlaptop> scp worldcubeassociation.org:/tmp/cubing.sql.tar.gz .
+cubing.sql.tar.gz                                                       100%  140MB  28.0MB/s   00:05
+/tmp @yourlaptop> tar xvf cubing.sql.tar.gz
 cubing.sql
-/tmp @staging> mysql
+/tmp @yourlaptop> mysql
 mysql> create database wca_backup_20170612_000909;
 Query OK, 1 row affected (0.01 sec)
 

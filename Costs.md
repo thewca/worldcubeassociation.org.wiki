@@ -4,7 +4,7 @@ Current expenses:
 - **Tarsnap**
 - **CloudFront CDN**
 - **Google Domains**
-- **HTTPS**
+- **HTTPS** - this will go away soon, see <https://github.com/thewca/worldcubeassociation.org/wiki/Update-the-ssl-certificate>
 
 The non-AWS expenses are all pretty minor (they all add up to less than $50 per year) expenses.
 

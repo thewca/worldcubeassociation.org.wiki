@@ -1,3 +1,5 @@
+**NOTE: The information below is out of date. Philippe and Jeremy are working on automating ssl certificate renewal via let's encrypt. See [issue 1838](https://github.com/thewca/worldcubeassociation.org/issues/1838) and [issue 1837](https://github.com/thewca/worldcubeassociation.org/issues/1837)**.
+
 ## Production
 
 * Choose between changing the private key or not

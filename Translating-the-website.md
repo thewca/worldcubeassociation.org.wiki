@@ -27,7 +27,7 @@ You can track the status of the existing translations on the [translations statu
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem |
 | French | Philippe Virouleau | @viroulep |
-| German | Gregor Billing |
+| German | Laura Ohrndorf | @Laura-O |
 | Hungarian | Niki Placskó |
 | Italian | Matteo Colombo | @MatteoColombo |
 | Japanese | Kotaro Terada |

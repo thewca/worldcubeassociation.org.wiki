@@ -1,3 +1,5 @@
+This "documentation" assumes a lot of knowledge. If you have questions about how WCA OAuth works, please contact the WST directly at <software@worldcubeassociation.org>. We'd love help turning this wiki page into a useful document on how to set up WCA OAuth on third party websites. In the mean time, we have the documentation below. You can also see some example code at in [thewca/wca-oauth](https://github.com/thewca/wca-oauth) repository.
+
 ## How to use response_type "code" (preferred method)
 
 NOTE: If you choose to use a scope other than empty string, be sure to include "public" as one of your scopes.

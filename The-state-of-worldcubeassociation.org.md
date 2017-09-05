@@ -9,7 +9,7 @@
 
 ## Backups
 
-We use the excellent Tarsnap for backups. See [Chef recipe](https://github.com/thewca/worldcubeassociation.org/blob/master/chef/site-cookbooks/wca/recipes/backup.rb)
+We use the excellent Tarsnap for backups. See [Chef recipe](https://github.com/thewca/worldcubeassociation.org/blob/master/chef/site-cookbooks/wca/recipes/backup.rb).
 
 ## Payments
 

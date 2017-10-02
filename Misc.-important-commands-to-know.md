@@ -12,6 +12,11 @@ Birthdate is 1966-04-04.
 All WCA ID for test accounts start with "2003FLEI".
 With a fresh reset, the first 8 accounts (2003FLEI01 to 2003FLEI08) are board members, others are delegates.
 
+## Secrets
+- Production secrets are stored in an encrypted chef [data bag](https://docs.chef.io/data_bags.html) at `chef/data_bags/secrets/production.json`.
+  - Show secrets: `knife data bag show secrets production -c /etc/chef/solo.rb --secret-file secrets/my_secret_key`
+  - Edit secrets: `knife data bag edit secrets production -c /etc/chef/solo.rb --secret-file secrets/my_secret_key`
+
 
 ## Finding your way using vagrant
 

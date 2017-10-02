@@ -15,10 +15,10 @@ The html/pdf/json generation is done by the [WCA Regulations Compiler](https://g
 pip install wrc --upgrade
 ```
 
-To generate pdf, `wrc` relies on a tool named `wkhtmltopdf`, so you need to get it too. We use a precompiled binary that can be found [here](http://download.gna.org/wkhtmltopdf/0.12/0.12.3/).
+To generate pdf, `wrc` relies on a tool named `wkhtmltopdf`, so you need to get it too. We use a precompiled binary that can be found [here](https://wkhtmltopdf.org/downloads.html).
 The following two lines will get it for you and install it to `/usr/local`:
 ```
-wget http://download.gna.org/wkhtmltopdf/0.12/0.12.3/wkhtmltox-0.12.3_linux-generic-amd64.tar.xz -O wkhtml.tar.xz
+wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.4/wkhtmltox-0.12.4_linux-generic-amd64.tar.xz -O wkhtml.tar.xz
 tar -xf wkhtml.tar.xz --strip-components=1 -C /usr/local
 ```
 

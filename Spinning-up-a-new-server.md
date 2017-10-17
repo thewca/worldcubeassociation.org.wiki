@@ -46,33 +46,24 @@ sys	0m1.790s
 
 ## passthetorch
 
-The `passthetorch` subcommand changes our elastic ip address to point at the new server and updates server descriptions. Currently, this command is interactive: it does some smoke tests of the new server, and if everything looks good, it updates your `/etc/hosts` file and tells you to poke around a bit. Once you've confirmed that things look good, you must type "HOLD ONTO YOUR BUTTS" and press enter. After that, it will change the server descriptions so the new production server is called `www.worldcubeassociation.org`, and the old production server is called `DELETEME_old_www.worldcubeassociation.org`.
+The `passthetorch` subcommand changes our elastic ip address to point at the new server and updates server descriptions. It does some smoke tests of the new server, and if everything looks good it will change the server IPs and descriptions so the new production server is called `www.worldcubeassociation.org`, and the old production server is called `DELETEME_old_www.worldcubeassociation.org`.
 
 ```bash
-~/gitting/worldcubeassociation.org @kaladin> scripts/servers.sh passthetorch
-Found instance 'www.worldcubeassociation.org' with id i-05bad8e5a0609e6ba!
-Found instance 'temp-new-server-via-cli' with id i-0a8478c4ce19aa5e8!
-Testing out new server at ec2-34-212-181-254.us-west-2.compute.amazonaws.com
-The new server at ec2-34-212-181-254.us-west-2.compute.amazonaws.com appears to be working.
+fatboyxpc ➜  worldcubeassociation.org git:(issue-2029) ✗ ./scripts/servers.sh passthetorch jfly-kaladin-arch
+Found instance 'www.worldcubeassociation.org' with id i-004f7d6c38a6463ad!
+Found instance 'temp-new-server-via-cli' with id i-0cdfd2c167d98b43f!
+Testing out new server at ec2-34-214-222-159.us-west-2.compute.amazonaws.com
+The new server at ec2-34-214-222-159.us-west-2.compute.amazonaws.com appears to be working.
 We're almost ready to assign it the elastic ip address 34.208.140.116
-Found instance 'temp-new-server-via-cli' with id i-0a8478c4ce19aa5e8 at ec2-34-212-181-254.us-west-2.compute.amazonaws.com (34.212.181.254)!
-Backed up /etc/hosts to /etc/hosts.old and added entry for worldcubeassociation.org.
-NOTE: This server is not live yet! I just added an entry to your hostsfile (www.worldcubeassociation.org should now resolve to 34.212.181.254) so you can test it out manually before we switchover the elastic ip address.
-Try visiting https://www.worldcubeassociation.org/server-status in your web browser. At the bottom, you should see ip address 172.31.5.225.
-If you do not, then our attempt to edit /etc/hosts probably failed and you're still communicating with the current production server.
-If everything looks good, then run 'scripts/servers.sh passthetorch' to switchover to the new server.
-Please type "HOLD ONTO YOUR BUTTS" and press enter before proceeding.
-> HOLD ONTO YOUR BUTTS
-Backed up /etc/hosts to /etc/hosts.old and removed entry for worldcubeassociation.org.
-{
-    "AssociationId": "eipassoc-ad1c7f91"
-}
+ssh -i /home/james/.ssh/jfly-kaladin-arch.pem -o StrictHostKeyChecking=no -A cubing@ec2-34-214-222-159.us-west-2.compute.amazonaws.com rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcu
+beassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
 
-The new server with id i-0a8478c4ce19aa5e8 is now live with the elastic ip 34.208.140.116!
-Renamed server i-05bad8e5a0609e6ba to DELETEME_old_www.worldcubeassociation.org.
-Renamed server i-0a8478c4ce19aa5e8 to www.worldcubeassociation.org.
+The new server with id i-0cdfd2c167d98b43f is now live with the elastic ip 34.208.140.116!
+Renamed server i-004f7d6c38a6463ad to DELETEME_old_www.worldcubeassociation.org.
+Renamed server i-0cdfd2c167d98b43f to www.worldcubeassociation.org.
 Don't forget to terminate the old server named DELETEME_old_www.worldcubeassociation.org!
-You can do this by running 'scripts/servers.sh reap-servers'.
+You can do this by running './scripts/servers.sh reap-servers'.
+fatboyxpc ➜  worldcubeassociation.org git:(issue-2029) ✗
 ```
 
 ## reap-servers

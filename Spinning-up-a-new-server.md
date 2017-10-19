@@ -49,21 +49,24 @@ sys	0m1.790s
 The `passthetorch` subcommand changes our elastic ip address to point at the new server and updates server descriptions. It does some smoke tests of the new server, and if everything looks good it will change the server IPs and descriptions so the new production server is called `www.worldcubeassociation.org`, and the old production server is called `DELETEME_old_www.worldcubeassociation.org`.
 
 ```bash
-fatboyxpc ➜  worldcubeassociation.org git:(issue-2029) ✗ ./scripts/servers.sh passthetorch jfly-kaladin-arch
-Found instance 'www.worldcubeassociation.org' with id i-004f7d6c38a6463ad!
-Found instance 'temp-new-server-via-cli' with id i-0cdfd2c167d98b43f!
-Testing out new server at ec2-34-214-222-159.us-west-2.compute.amazonaws.com
-The new server at ec2-34-214-222-159.us-west-2.compute.amazonaws.com appears to be working.
+fatboyxpc ➜  worldcubeassociation.org git:(dont-clobber-authorized-keys) scripts/servers.sh passthetorch
+Found instance 'www.worldcubeassociation.org' with id i-049d6e2238fbfa3c7!
+Found instance 'temp-new-server-via-cli' with id i-0ca8076c4f8111809!
+Warning: Permanently added 'worldcubeassociation.org,34.208.140.116' (ECDSA) to the list of known hosts.
+Testing out new server at ec2-54-201-138-111.us-west-2.compute.amazonaws.com
+The new server at ec2-54-201-138-111.us-west-2.compute.amazonaws.com appears to be working.
 We're almost ready to assign it the elastic ip address 34.208.140.116
-ssh -i /home/james/.ssh/jfly-kaladin-arch.pem -o StrictHostKeyChecking=no -A cubing@ec2-34-214-222-159.us-west-2.compute.amazonaws.com rsync -az -e "ssh -o StrictHostKeyChecking=no" --info=progress2 cubing@worldcu
-beassociation.org:/home/cubing/worldcubeassociation.org/secrets/ /home/cubing/worldcubeassociation.org/secrets
+              0   0%    0.00kB/s    0:00:00 (xfr#0, to-chk=0/46333)
+{
+    "AssociationId": "eipassoc-01d00b3e"
+}
 
-The new server with id i-0cdfd2c167d98b43f is now live with the elastic ip 34.208.140.116!
-Renamed server i-004f7d6c38a6463ad to DELETEME_old_www.worldcubeassociation.org.
-Renamed server i-0cdfd2c167d98b43f to www.worldcubeassociation.org.
+The new server with id i-0ca8076c4f8111809 is now live with the elastic ip 34.208.140.116!
+Renamed server i-049d6e2238fbfa3c7 to DELETEME_old_www.worldcubeassociation.org.
+Renamed server i-0ca8076c4f8111809 to www.worldcubeassociation.org.
 Don't forget to terminate the old server named DELETEME_old_www.worldcubeassociation.org!
-You can do this by running './scripts/servers.sh reap-servers'.
-fatboyxpc ➜  worldcubeassociation.org git:(issue-2029) ✗
+You can do this by running 'scripts/servers.sh reap-servers'.
+fatboyxpc ➜  worldcubeassociation.org git:(dont-clobber-authorized-keys)
 ```
 
 ## reap-servers

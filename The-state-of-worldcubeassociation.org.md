@@ -9,7 +9,6 @@
 
 [This milestone](https://github.com/thewca/worldcubeassociation.org/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Drop+PHP%22) tracks our progress in porting our PHP code to Ruby on Rails.
 
-
 ## Backups
 
 We use the excellent Tarsnap for backups. See [Chef recipe](https://github.com/thewca/worldcubeassociation.org/blob/master/chef/site-cookbooks/wca/recipes/backup.rb).

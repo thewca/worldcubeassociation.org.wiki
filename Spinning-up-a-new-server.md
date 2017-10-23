@@ -8,9 +8,9 @@ There are 3 main subcommands for `servers.sh`:
 - `passthetorch` - Switchover from the current production instance to the new one created by `new`.
 - `reap-servers` - Kill the old production server that is no longer being used after `passthetorch`.
 
-# Note
+**NOTE**: All the above commands take an optional `--staging` argument if you want to spin up a new staging server.
 
-If you want to spin up a new staging server, both the `new` and `passthetorch` commands take an optional `--staging` argument.
+# Note
 
 I intentionally wrote `passthetorch` and `reap-servers` in a way that requires user input. I am open to removing the user input and combining all 3 steps. My thinking was that we should use this `servers.sh` script for a while and learn what sort of issues arise before we fully automate everything.
 

@@ -44,6 +44,8 @@ sys	0m1.790s
 
 **As you can see above, creating a new server and bootstrapping it takes just under 40 minutes.**
 
+**If you want to test this new server out before making it live, check out the `hostfile` subcommand.**
+
 ## passthetorch
 
 The `passthetorch` subcommand changes our elastic ip address to point at the new server and updates server descriptions. It does some smoke tests of the new server, and if everything looks good it will change the server IPs and descriptions so the new production server is called `www.worldcubeassociation.org`, and the old production server is called `DELETEME_old_www.worldcubeassociation.org`.

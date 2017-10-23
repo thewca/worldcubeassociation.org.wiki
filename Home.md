@@ -8,7 +8,7 @@ Awesome, we need help! Please take a look at [[how to join the WCA Software Team
 
 ## Are you interested in translating the website into your native language?
 
-Thanks in advance! We are a global organization, and we love being able to show that by supporting the many languages our members speak. Please see [[Translating the website|Translating the website]].
+Thanks in advance! We are a global organization, and we love being able to show that by supporting the many languages our members speak. Please see [[translating the website|Translating the website]].
 
 ## Are you a member of the WCA Regulations Committee?
 

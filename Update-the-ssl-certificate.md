@@ -1,1 +1,0 @@
-**NOTE: Philippe and Jeremy are working on automating ssl certificate renewal via let's encrypt. See [issue 1838](https://github.com/thewca/worldcubeassociation.org/issues/1838) and [issue 1837](https://github.com/thewca/worldcubeassociation.org/issues/1837)**.

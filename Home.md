@@ -12,7 +12,7 @@ Thanks in advance! We are a global organization, and we love being able to show 
 
 ## Are you a member of the WCA Regulations Committee?
 
-* [[Update to TNoodle|Update to TNoodle]]
+* [[Updating TNoodle|Updating TNoodle]]
 
 ## Are you a developer looking to integrate with the WCA website?
 

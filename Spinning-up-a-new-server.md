@@ -12,6 +12,8 @@ There are 3 main subcommands for `servers.sh`:
 
 I intentionally wrote `passthetorch` and `reap-servers` in a way that requires user input. I am open to removing the user input and combining all 3 steps. My thinking was that we should use this `servers.sh` script for a while and learn what sort of issues arise before we fully automate everything.
 
+If you want to spin up a new staging server, both the `new` and `passthetorch` commands take an optional `--staging` argument.
+
 ## new
 
 Create a new server named `temp-new-server-via-cli` and install all our software and dependencies.

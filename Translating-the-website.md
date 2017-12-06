@@ -47,7 +47,6 @@ Some translations have already been started, here are the current works in progr
 | Language | Translator |
 | -------- | ---------- |
 | Korean | Ilkyoo Choi |
-| Slovakian | Anton Mozola |
 
 ## General notes
 

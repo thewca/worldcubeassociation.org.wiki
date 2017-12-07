@@ -38,7 +38,7 @@ You can track the status of the existing translations on the [translations statu
 | Russian | Oleg Gritsenko | @Claster |
 | Slovakian | Anton Mozola |
 | Slovenian | Jernej Omulec |
-| Spanish-European | Luis J. Iáñez | @Luis-J-Ianez |
+| Spanish-European | Raúl Morales Hidalgo and Carlos Méndez García-Barroso | @moralsh and ? |
 
 ## WIP Translations
 

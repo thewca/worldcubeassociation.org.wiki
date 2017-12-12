@@ -20,8 +20,8 @@ You can track the status of the existing translations on the [translations statu
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
-| Chinese-Simplified | Baiqiang Dong | @Baiqiang |
-| Chinese-Traditional | Rui-Jun Liu |
+| Chinese-Simplified (zh-CN)| Baiqiang Dong | @Baiqiang |
+| Chinese-Traditional (zh-TW) | Rui-Jun Liu |
 | Croatian | Dominik Vidaković |
 | Czech | Kristýna Vaštová |
 | Danish | Daniel Edgal |

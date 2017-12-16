@@ -48,7 +48,7 @@ Some translations have already been started, here are the current works in progr
 | Language | Translator |
 | -------- | ---------- |
 | Korean | Ilkyoo Choi (expected to be finished March, 2018) |
-
+| Finnish | Timo Norrkniivilä (expected to bebe finished by the end of 2017 |
 ## General notes
 
 Although there are around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.

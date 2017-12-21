@@ -8,6 +8,9 @@ Known open source projects using WCA OAuth:
 - [live.cubing.net](https://live.cubing.net/) - GitHub: [cubing/ccm](https://github.com/cubing/ccm)
 - wc2017 - GitHub: [viroulep/wc2017](https://github.com/viroulep/wc2017)
 
+## Staging OAuth Application 
+
+When populating the staging database (see code [here](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/lib/tasks/db.rake)), we create a "Example Application for staging". You can see the details here: https://staging.worldcubeassociation.org/oauth/applications/1. This application is configured in a very special, insecure way: it allows any redirect uri to be specified when you're using it in the OAuth flow. This means anyone can use it for testing/demo purposes, where you don't necessarily want to mess with state on the real production server.
 
 ## How to use response_type "code" (preferred method)
 

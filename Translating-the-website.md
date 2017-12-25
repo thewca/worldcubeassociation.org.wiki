@@ -28,6 +28,7 @@ You can track the status of the existing translations on the [translations statu
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem |
 | French | Philippe Virouleau | @viroulep |
+| Finnish | Timo Norrkniivilä |
 | German | Laura Ohrndorf | @Laura-O |
 | Hungarian | Niki Placskó |
 | Italian | Matteo Colombo | @MatteoColombo |
@@ -48,7 +49,7 @@ Some translations have already been started, here are the current works in progr
 | Language | Translator |
 | -------- | ---------- |
 | Korean | Ilkyoo Choi (expected to be finished March, 2018) |
-| Finnish | Timo Norrkniivilä (expected to be finished by the end of 2017 |
+
 ## General notes
 
 Although there are around 500 keys to translate, most of them are very simple and the overall number of actual words to translate is around 2500.

@@ -27,8 +27,8 @@ You can track the status of the existing translations on the [translations statu
 | Czech | Kristýna Vaštová |
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem |
-| French | Philippe Virouleau | @viroulep |
 | Finnish | Timo Norrkniivilä |
+| French | Philippe Virouleau | @viroulep |
 | German | Laura Ohrndorf | @Laura-O |
 | Hungarian | Niki Placskó |
 | Italian | Matteo Colombo | @MatteoColombo |

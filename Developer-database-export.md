@@ -5,7 +5,7 @@ We maintain two database exports:
 1. The well known public database export: https://www.worldcubeassociation.org/results/misc/export.html
 2. The not so well known developer database export: https://www.worldcubeassociation.org/wst/wca-developer-database-dump.zip
 
-The "public database export" is used by tons of software, and is great if you want to run statistics against all the results ever achieved in competition. We **try** not to change it, and consequently it does not have some of the new interesting data that we've started tracking our database over the years.
+The "public database export" is used by tons of software, and is great if you want to run statistics against all the results ever achieved in competition. We try not to change it, and consequently it does not have some of the new interesting data that we've started tracking our database over the years.
 
 The "developer database export" confusingly enough, is **also** publicly accessible. It is a production database dump with sensitive data (birthdays, emails, etc) removed. The schema should match [exactly what's in master's `structure.sql`](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/db/structure.sql), so natrually, it's schema changes with every database migration. This dump is used by WCA Software Team members for website development purposes, and third party developers who want to do interesting data analyses not possible with the public database export (for an example, see @jonatanklosko's awesome [wca_statistics](https://github.com/jonatanklosko/wca_statistics) project).
 

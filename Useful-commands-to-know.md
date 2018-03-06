@@ -96,3 +96,8 @@ An easy way to inspect the application state is to use `byebug`.
 You can basically put "byebug" somewhere in the code (preferably where you think it breaks :wink: ), and the application will stop on this point and open a `byebug` prompt in the application shell.
 If you already know `gdb` the features and usage are similar, please take a look at the [guide](https://github.com/deivid-rodriguez/byebug/blob/master/GUIDE.md) for a detailed overview.
 
+### Clearing Cache
+
+The server uses filestore for caching and we'll need to periodically clear the cache.
+
+Running `df -h` will show 100% usage on `/`. When this happens, we'll  need to run the Rake command:  `RACK_ENV=production bin/rake tmp:cache:clear` 

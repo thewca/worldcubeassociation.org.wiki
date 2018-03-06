@@ -31,6 +31,7 @@ You can track the status of the existing translations on the [translations statu
 | French | Philippe Virouleau | @viroulep |
 | German | Laura Ohrndorf | @Laura-O |
 | Hungarian | Niki Placskó |
+| Indonesian | Hafizh Dary Faridhan Hudoyo | @HafizhHD |
 | Italian | Matteo Colombo | @MatteoColombo |
 | Japanese | Kotaro Terada |
 | Polish | Jonatan Kłosko | @jonatanklosko |

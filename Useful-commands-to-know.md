@@ -1,5 +1,3 @@
-(Relevant issue: https://github.com/thewca/worldcubeassociation.org/issues/307)
-
 How to run migrations on production or staging after deploying the latest code:
 
 `~/worldcubeassociation.org/WcaOnRails @production> RAILS_ENV=production bin/rake db:migrate`

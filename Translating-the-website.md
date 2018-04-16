@@ -32,7 +32,7 @@ You can track the status of the existing translations on the [translations statu
 | German | Laura Ohrndorf | @Laura-O |
 | Hungarian | Niki Placskó |
 | Indonesian | Hafizh Dary Faridhan Hudoyo | @HafizhHD |
-| Italian | Matteo Colombo | @MatteoColombo |
+| Italian | Matteo Colombo, Simone Cantarelli | @MatteoColombo, @SimoneCantarelli |
 | Japanese | Kotaro Terada |
 | Polish | Jonatan Kłosko | @jonatanklosko |
 | Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |

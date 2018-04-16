@@ -34,6 +34,7 @@ You can track the status of the existing translations on the [translations statu
 | Indonesian | Hafizh Dary Faridhan Hudoyo | @HafizhHD |
 | Italian | Matteo Colombo, Simone Cantarelli | @MatteoColombo, @SimoneCantarelli |
 | Japanese | Kotaro Terada |
+| Korean | Ilkyoo Choi |
 | Polish | Jonatan Kłosko | @jonatanklosko |
 | Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |
 | Portuguese-European | António Gomes | @cubizh |
@@ -49,7 +50,6 @@ Some translations have already been started, here are the current works in progr
 
 | Language | Translator |
 | -------- | ---------- |
-| Korean | Ilkyoo Choi (expected to be finished March, 2018) |
 
 ## General notes
 

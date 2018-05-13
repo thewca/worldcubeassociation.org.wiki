@@ -16,6 +16,10 @@ Thanks in advance! We are a global organization, and we love being able to show 
 
 ## Are you a developer looking to integrate with the WCA website?
 
+We *do* have a v0 API you can consume, and we would love for you to battle test it and give us feedback! Please bear in mind that we are a small team, and we haven't taken the time to document our API. We plan to do so with v1 of the API, but we do not have a timeline for when we will release a v1 of our API. For now, if you want to figure out what our API does, we recommend looking at the source code (see [here](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/config/routes.rb), search for "namespace :api" at the bottom).
+
+We do have some documentation on our OAuth API and the official WCA competition data format standard:
+
 * See our [[OAuth documentation notes|OAuth documentation notes]]
 * Read about the [[WCA Competition Interchange Format|WCIF]]
 

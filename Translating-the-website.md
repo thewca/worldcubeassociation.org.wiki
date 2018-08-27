@@ -26,7 +26,7 @@ You can track the status of the existing translations on the [translations statu
 | Croatian | Dominik Vidaković |
 | Czech | Kristýna Vaštová |
 | Danish | Daniel Edgal |
-| Dutch | Ron van Bruchem |
+| Dutch | Ron van Bruchem, Heleen van der Ree |
 | Finnish | Timo Norrkniivilä |
 | French | Philippe Virouleau | @viroulep |
 | German | Laura Ohrndorf | @Laura-O |

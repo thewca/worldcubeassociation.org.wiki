@@ -260,7 +260,7 @@ Just skip this part if you don't intend to mess with i18n internal in the websit
 
 To activate a locale:
 - Add the locale with the language information to the available locales (in `WcaOnRails/config/locales/locales.rb`)
-- Activate the `moment` locale in the `WcaOnRails/app/assets/javascripts/application.js` (see the 'fr' example)
+- Activate the `fullCalendar`/`moment` locale in the `WcaOnRails/app/assets/javascripts/application.js` (look at the numerous examples)
 
 You can check missing translations by running `i18n-tasks missing` in the `WcaOnRails` directory.
 

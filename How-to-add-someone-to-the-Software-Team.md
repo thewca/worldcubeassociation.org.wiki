@@ -3,3 +3,6 @@
 3. Add them to the WCA Software Team GitHub team: <https://github.com/orgs/thewca/teams/software-team/members>.
 4. Add them to the developers team of the wca Organisation on NPM: <https://www.npmjs.com/settings/wca/teams/team/developers/users>
 5. Have them send out an introduction email to software@worldcubeassociation.org with a favorite Youtube video and some goals for what they hope to accomplish while on the team.
+
+
+When someone leaves the software team, they should be removed from all of the above.

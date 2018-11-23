@@ -12,9 +12,9 @@ Known open source projects using WCA OAuth:
 
 When populating the staging database (see code [here](https://github.com/thewca/worldcubeassociation.org/blob/master/WcaOnRails/lib/tasks/db.rake)), we create a "Example Application for staging". You can see the details here: https://staging.worldcubeassociation.org/oauth/applications/1. This application is configured in a very special, insecure way: it allows any redirect uri to be specified when you're using it in the OAuth flow. This means anyone can use it for testing/demo purposes, where you don't necessarily want to mess with state on the real production server.
 
-## How to use response_type "code" (preferred method)
-
 NOTE: If you choose to use a scope other than empty string, be sure to include "public" as one of your scopes.
+
+## How to use response_type "code" (preferred method)
 
 NOTE: This is just a writeup of the very simple "can authenticate with grant_type authorization" test in [spec/requests/oauth/oauth_spec.rb](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L42). Included throughout are links to the relevant parts of the test.
 
@@ -49,5 +49,23 @@ NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 ```
 
 ## How to use response_type "token" (implicit authorization)
+NOTE: This is just a writeup of the very simple "can authenticate with response_type authorization" test in [spec/requests/oauth/oauth_spec.rb](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51). An python3 implementation example can be found in the [thewca/wca-oauth](https://github.com/thewca/wca-oauth) repository.
 
-This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret. Until we write this up in more detail, you will have to deduce how it works from our [test](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51).
+This is much simpler than the response_type "code" flow described above, but should only be used in **pure client side applications**, where there is no place to hide your application's secret. Also, please don't use it in scripts without human intervention to not have your password sitting around in a file somewhere.
+
+1) First, get your access token by using your user email address and your WCA user password.
+
+```bash
+curl -X POST -F grant_type=password -F username=8@worldcubeassociation.org" -F password="wca" https://staging.worldcubeassociation.org/oauth/token
+{"access_token": "336c5803943502d2c960cb3dc7a7fafd87fd1ede2af068239d2c1b040cee0040","token_type": "Bearer","expires_in": 7200,"refresh_token": "44a7166ec9240ab1cda001f017d510870d9755aa059cb5cfa362c6a0d07deaa9","scope": "public","created_at": 1542981494}
+```
+NOTE: you have to add your scopes in this first request to get the correct access token. (e.g. `-D scope="public competitions"`)
+
+2) And that's about all! Try hitting the `/me` route with your new access token!
+
+```bash
+curl H "Authorization: Bearer 336c5803943502d2c960cb3dc7a7fafd87fd1ede2af068239d2c1b040cee0040" https://staging.worldcubeassociation.org/api/v0/me
+{"me": {"class": "user","url": "https://staging.worldcubeassociation.org/persons/2005FLEI01","id": 8,"wca_id": "2005FLEI01","name": "Jeremy Fleischman","gender": "m","country_iso2": "US","delegate_status": null,"created_at": "2010-12-29T22:25:01.000Z","updated_at": "2018-11-22T15:41:28.000Z","teams": [{"friendly_id": "wst","leader": true}],"avatar": {"url": "https://staging.worldcubeassociation.org/uploads/user/avatar/2005FLEI01/1441167621.jpg","thumb_url": "https://staging.worldcubeassociation.org/uploads/user/avatar/2005FLEI01/1441167621_thumb.jpg","is_default": false}}}
+```
+
+If this works, other routes should work, too, as long as you are authorized to do them and you choose the appropriate tokens.

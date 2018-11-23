@@ -49,9 +49,14 @@ NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 ```
 
 ## How to use response_type "token" (implicit authorization)
-NOTE: This is just a writeup of the very simple "can authenticate with response_type authorization" test in [spec/requests/oauth/oauth_spec.rb](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51). An python3 implementation example can be found in the [thewca/wca-oauth](https://github.com/thewca/wca-oauth) repository.
+This is much simpler than the response_type "code" flow described above, but should only be used in pure client side javascript applications, where there is no place to hide your application's secret. Until we write this up in more detail, you will have to deduce how it works from our [test](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L51).
 
-This is much simpler than the response_type "code" flow described above, but should only be used in **pure client side applications**, where there is no place to hide your application's secret. Also, please don't use it in scripts without human intervention to not have your password sitting around in a file somewhere.
+
+## How to use response_type "password" (implicit authorization)
+
+This is much easier than both methods described above, but please don't use it in scripts without human intervention to not have your password sitting around in a file somewhere. We recommend to use an API token directly rather an using username and password to obtain an API token each time.
+
+A python3 implementation example can be found in the [thewca/wca-oauth](https://github.com/thewca/wca-oauth) repository.
 
 1) First, get your access token by using your user email address and your WCA user password.
 

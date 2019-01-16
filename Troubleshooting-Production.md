@@ -28,6 +28,21 @@ php5-fpm start/running, process 10458
 
 ## Debugging Rails
 
-We run our Rails code on Gunicorn. Rails logs are at `/home/cubing/worldcubeassociation.org/WcaOnRails/log/production.log`, and Gunicorn logs are at `/home/cubing/worldcubeassociation.org/WcaOnRails/log/unicorn-production.log`.
+We run our Rails code on Unicorn. Rails logs are at `/home/cubing/worldcubeassociation.org/WcaOnRails/log/production.log`, and Unicorn logs are at `/home/cubing/worldcubeassociation.org/WcaOnRails/log/unicorn-production.log`.
+
+Sometimes Unicorn crashes due to low memory. Unfortunately, we currently don't recover from this situation (we should probably run Unicorn under supervisord, as we do for delayed-job). If this happens, you'll see that there are no Unicorn processes:
+
+```
+~ @production> ps -efw | grep -i unicorn
+cubing   14779 14546  0 17:56 pts/3    00:00:00 grep -i unicorn
+~ @production>
+```
+
+You can start Unicorn back up by doing a deploy
+
+```
+~ @production> /home/cubing/worldcubeassociation.org/scripts/deploy.sh restart_app
+...
+```
 
 New Relic can also be a useful tool for getting some insight into Rails.

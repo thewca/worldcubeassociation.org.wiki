@@ -38,7 +38,7 @@ cubing   14779 14546  0 17:56 pts/3    00:00:00 grep -i unicorn
 ~ @production>
 ```
 
-You can start Unicorn back up by doing a deploy
+You can start Unicorn back up by doing a deploy:
 
 ```
 ~ @production> /home/cubing/worldcubeassociation.org/scripts/deploy.sh restart_app

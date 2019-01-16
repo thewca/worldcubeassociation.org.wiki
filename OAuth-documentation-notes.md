@@ -7,6 +7,7 @@ Known open source projects using WCA OAuth:
 - [cubingza.org](https://cubingza.org/) - GitHub: [AlphaSheep/CubingZA-Website](https://github.com/AlphaSheep/CubingZA-Website)
 - [live.cubing.net](https://live.cubing.net/) - GitHub: [cubing/ccm](https://github.com/cubing/ccm)
 - wc2017 - GitHub: [viroulep/wc2017](https://github.com/viroulep/wc2017)
+- [speedcubingfrance.org](https://speedcubingfrance.org/) - GitHub: [speedcubingfrance/speedcubingfrance.org](https://github.com/speedcubingfrance/speedcubingfrance.org)
 
 ## Staging OAuth Application 
 

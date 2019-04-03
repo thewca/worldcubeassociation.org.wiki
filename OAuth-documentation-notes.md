@@ -55,7 +55,7 @@ This is much simpler than the response_type "code" flow described above, but sho
 
 ## How to use response_type "password" (implicit authorization)
 
-This is easier than both methods described above, but please don't use it in scripts without human intervention. You should never store your password in a file! You should instead store an API token (also in a secure manner). Dealing with secrets is hard =(
+This is easier than both methods described above, but please don't use it in scripts without human intervention. You should never store your password in a file! You should instead store an API token (in a secure manner, don't just commit it to GitHub). Dealing with secrets is hard =(
 
 A python3 implementation example can be found in the [thewca/wca-oauth](https://github.com/thewca/wca-oauth) repository.
 

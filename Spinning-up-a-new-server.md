@@ -10,6 +10,8 @@ There are 3 main subcommands for `servers.sh`:
 
 **NOTE**: All the above commands take an optional `--staging` argument if you want to spin up a new staging server.
 
+After spinning up a new server, you will have to change the IP restriction of our Google API key!
+
 # Note
 
 I intentionally wrote `passthetorch` and `reap-servers` in a way that requires user input. I am open to removing the user input and combining all 3 steps. My thinking was that we should use this `servers.sh` script for a while and learn what sort of issues arise before we fully automate everything.
@@ -101,3 +103,7 @@ Please type "HOLD ONTO YOUR BUTTS" and press enter before proceeding.
 
 Successfully terminated DELETEME_old_www.worldcubeassociation.org
 ```
+
+## Changing our Google API KEY
+
+You should go to the [developer console](https://console.developers.google.com/apis/credentials?project=wca-website&pli=1) (login with the wca.software google account which is in our credentials document), select the "WCA production key", and add the new server's IP (you should also remove the old server's IP).

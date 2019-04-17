@@ -15,6 +15,7 @@ With a fresh reset, the first 8 accounts (2003FLEI01 to 2003FLEI08) are board me
   - Show secrets: `knife data bag show secrets production -c /etc/chef/solo.rb --secret-file secrets/my_secret_key`
   - Edit secrets: `knife data bag edit secrets production -c /etc/chef/solo.rb --secret-file secrets/my_secret_key`
 
+**Note:** in order to do this locally, you need to fetch the `secrets/my_secret_key` key from production, as well as fetch and edit the chef configuration file `/etc/chef/solo.rb` from production.
 
 ## Finding your way using vagrant
 

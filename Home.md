@@ -23,7 +23,7 @@ If you are interested in API design and want to help us with developing v1 of ou
 We do have some documentation on our OAuth API and the official WCA competition data format standard:
 
 * See our [[OAuth documentation notes|OAuth documentation notes]]
-* Read about the [[WCA Competition Interchange Format|WCIF]]
+* Read about the [[WCA Competition Interchange Format (WCIF)|WCIF]]
 
 Here we have a collection of replies to different emails about the API
 * List of available endpoints [here](https://github.com/thewca/worldcubeassociation.org/blob/805d6ddbff5d55bd8ec67f8477efc579b8212de5/WcaOnRails/config/routes.rb#L176-L200).

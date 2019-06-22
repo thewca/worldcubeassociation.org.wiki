@@ -19,7 +19,16 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 
 **PRs that have gone 3 months without activity are subject to being closed.**
 
-# How to merge and deploy a PR
+
+# How to deploy a branch to staging
+
+1. `ssh cubing@staging.worldcubeassociation.org`
+2. `git remote add jfly https://github.com/jfly/worldcubeassociation.org.git`
+3. `git fetch jfly && git checkout jfly/BRANCHNAME`
+4. `worldcubeassociation.org/scripts/deploy.sh rebuild_rails`
+   - See instructions below for if you're deploying something that isn't just a Rails code change (such as migrations, chef, etc...)
+
+# How to merge and deploy a PR to prod
 
 1. You can click the green merge button, but if you'd rather keep the commit history clean, you can also push via the command line and do a FF if you want.
 2. Deploy your code to the production server: `ssh cubing@worldcubeassociation.org worldcubeassociation.org/scripts/deploy.sh pull_latest rebuild_regs rebuild_rails`. (you can get the ssh password over on our [secrets doc](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY/), feel free to run `ssh-copy-id` so you can do passwordless SSH in the future. If this feels unnecessary to you, it is, please check out [issue #989](https://github.com/thewca/worldcubeassociation.org/issues/989)).

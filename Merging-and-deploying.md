@@ -23,6 +23,7 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 # How to deploy a branch to staging
 
 1. `ssh cubing@staging.worldcubeassociation.org`
+2. `cd worldcubeassociation.org`
 2. `git remote add jfly https://github.com/jfly/worldcubeassociation.org.git`
 3. `git fetch jfly && git checkout jfly/BRANCHNAME`
 4. `worldcubeassociation.org/scripts/deploy.sh rebuild_rails`

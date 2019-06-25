@@ -51,6 +51,7 @@ Some translations have already been started, here are the current works in progr
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
+| Ukrainian | Roman Ostapenko | |
 
 ## General notes
 

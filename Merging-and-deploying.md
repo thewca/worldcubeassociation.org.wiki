@@ -27,7 +27,7 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 2. `git remote add jfly https://github.com/jfly/worldcubeassociation.org.git`
 3. `git fetch jfly && git checkout jfly/BRANCHNAME`
 4. `worldcubeassociation.org/scripts/deploy.sh rebuild_rails`
-   - See instructions below for if you're deploying something that isn't just a Rails code change (such as migrations, chef, etc...)
+   - See instructions below for if you're deploying something that isn't just a Rails code change (such as migrations, chef, regulations, etc...)
 
 # How to merge and deploy a PR to prod
 

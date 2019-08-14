@@ -20,7 +20,7 @@ I intentionally wrote `passthetorch` and `reap-servers` in a way that requires u
 
 Create a new server named `temp-new-server-via-cli` and install all our software and dependencies.
 ```
-~/gitting/worldcubeassociation.org @kaladin> time scripts/servers.sh new jfly-kaladin-arch
+$ time scripts/servers.sh new jfly-kaladin-arch
 Allocated new server with instance id: i-0a8478c4ce19aa5e8 and named it temp-new-server-via-cli.
 Its public dns name is ec2-34-212-181-254.us-west-2.compute.amazonaws.com.
 Waiting for temp-new-server-via-cli to finish initializing... done!
@@ -55,7 +55,7 @@ sys	0m1.790s
 The `passthetorch` subcommand changes our elastic ip address to point at the new server and updates server descriptions. It does some smoke tests of the new server, and if everything looks good it will change the server IPs and descriptions so the new production server is called `www.worldcubeassociation.org`, and the old production server is called `DELETEME_old_www.worldcubeassociation.org`.
 
 ```bash
-fatboyxpc ➜  worldcubeassociation.org git:(dont-clobber-authorized-keys) scripts/servers.sh passthetorch
+$ scripts/servers.sh passthetorch
 Found instance 'www.worldcubeassociation.org' with id i-049d6e2238fbfa3c7!
 Found instance 'temp-new-server-via-cli' with id i-0ca8076c4f8111809!
 Warning: Permanently added 'worldcubeassociation.org,34.208.140.116' (ECDSA) to the list of known hosts.
@@ -80,7 +80,7 @@ fatboyxpc ➜  worldcubeassociation.org git:(dont-clobber-authorized-keys)
 After the new server goes live, you still need to kill the old server (now named `DELETEME_old_www.worldcubeassociation.org`). This command prompts the user before actually doing anything destructive:
 
 ```
-~/gitting/worldcubeassociation.org @kaladin> scripts/servers.sh reap-servers
+$ scripts/servers.sh reap-servers
 Found instance 'DELETEME_old_www.worldcubeassociation.org' with id i-05bad8e5a0609e6ba!
 I am going to terminate DELETEME_old_www.worldcubeassociation.org
 Please type "HOLD ONTO YOUR BUTTS" and press enter before proceeding.

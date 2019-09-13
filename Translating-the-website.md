@@ -33,7 +33,7 @@ You can track the status of the existing translations on the [translations statu
 | Hungarian | Niki Placskó |
 | Indonesian | Hafizh Dary Faridhan Hudoyo | @HafizhHD |
 | Italian | Simone Cantarelli | @SimoneCantarelli |
-| Japanese | Kotaro Terada, Yuki Tanaka |
+| Japanese | Kotaro Terada, Yuki Tanaka | @kotarot @yktanaka |
 | Korean | Ilkyoo Choi |
 | Polish | Jonatan Kłosko | @jonatanklosko |
 | Portuguese-Brazilian | Pedro Santos Guimarães | @pedrosino |

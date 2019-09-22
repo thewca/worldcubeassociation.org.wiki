@@ -1,6 +1,6 @@
 [`scripts/servers.sh`](https://github.com/thewca/worldcubeassociation.org/blob/master/scripts/servers.sh) is a script that uses the AWS CLI to create new production servers.
 
-Before using `servers.sh`, you need to install and configure the AWS CLI. Instructions for this are on [this Google doc](https://docs.google.com/document/d/1WYYUg5RukgCSA7Mt6xfQ1ZCpYzax8ksekcp8PMMBSOg/edit#heading=h.wghugr3560m4)
+Before using `servers.sh`, you need to install and configure the AWS CLI. Instructions for this are on [this Google doc](https://docs.google.com/document/d/1WYYUg5RukgCSA7Mt6xfQ1ZCpYzax8ksekcp8PMMBSOg/edit#heading=h.wghugr3560m4).
 
 There are 3 main subcommands for `servers.sh`:
 

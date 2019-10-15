@@ -8,6 +8,8 @@ Known open source projects using WCA OAuth:
 - [live.cubing.net](https://live.cubing.net/) - GitHub: [cubing/ccm](https://github.com/cubing/ccm)
 - wc2017 - GitHub: [viroulep/wc2017](https://github.com/viroulep/wc2017)
 - [speedcubingfrance.org](https://speedcubingfrance.org/) - GitHub: [speedcubingfrance/speedcubingfrance.org](https://github.com/speedcubingfrance/speedcubingfrance.org)
+- [Scrambles Matcher](https://viroulep.github.io/scrambles-matcher/) - GitHub: [viroulep/scrambles-matcher](https://github.com/viroulep/scrambles-matcher)
+- [WCA Live](https://live.worldcubeassociation.org) - GitHub: [thewca/wca-live](https://github.com/thewca/wca-live)
 
 ## Staging OAuth Application 
 

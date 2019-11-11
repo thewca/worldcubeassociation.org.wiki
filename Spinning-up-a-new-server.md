@@ -10,7 +10,7 @@ There are 3 main subcommands for `servers.sh`:
 
 **NOTE**: All the above commands take an optional `--staging` argument if you want to spin up a new staging server.
 
-**After** spinning up a new server, you will have to [change the IP restriction](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server#changing-our-google-api-key) of our Google API key!
+Right now, we use elastic IP address to ensure that our new server has the same IP address as the old one. If we ever change that IP, we will need to [change the IP restriction](https://github.com/thewca/worldcubeassociation.org/wiki/Spinning-up-a-new-server#changing-our-google-api-key) of our Google API key!
 
 # Note
 

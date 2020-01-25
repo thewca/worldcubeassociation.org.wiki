@@ -43,6 +43,7 @@ You can track the status of the existing translations on the [translations statu
 | Slovakian | Anton Mozola |
 | Slovenian | Jernej Omulec |
 | Spanish-European | Raúl Morales Hidalgo and Carlos Méndez García-Barroso | @moralsh and ? |
+| Ukrainian | Roman Ostapenko | |
 | Vietnamese | Trung Vương Thiện | @trungams |
 
 ## WIP Translations
@@ -51,7 +52,6 @@ Some translations have already been started, here are the current works in progr
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
-| Ukrainian | Roman Ostapenko | |
 
 ## General notes
 

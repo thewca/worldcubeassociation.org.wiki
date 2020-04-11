@@ -101,6 +101,8 @@ import Icon from 'semantic/elements/Icon';
 import 'semantic-css/icon';
 ```
 
+If you want to write custom (S)CSS that would be active only when that component is used, you can create a custom (s)css file in the same folder of your component and import it. Webpack will automatically include the style when loading the pack containing your component (again, see the real `posts_widget` example :)).
+
 I won't go much more in details as the rest is just putting together React
 components, which is not the scope of that documentation.
 

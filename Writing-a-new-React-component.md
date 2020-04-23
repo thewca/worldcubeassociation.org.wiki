@@ -155,57 +155,48 @@ page to load, how many posts to load, ...) in `app/controller/posts_controller.r
 ### Using these data in our component
 
 Now that we have an endpoint to fetch data from, we need to use it from our component.
-We have a Higher Order Component (HOC) that can be used to fetch data from a particular
+We have a hook that can be used to fetch data from a particular
 endpoint.
-The `loadableComponent` HOC is available in the `requests` folder, and takes two
-parameters: the component to render, and an url to fetch from.
+The `useLoadedData` hook is available in the `requests/loadable` module, and takes one parameter: an url to fetch from.
 
 To make it clear, let's take this example:
 ```javascript
-import loadableComponent from '../requests/loadable';
-import { postsUrl } from '../requests/routes.js.erb';
-import Loading from '../requests/Loading';
-import Errored from '../requests/Errored';
-const PostsWidget = loadableComponent(({
-  id,
-  loadedState,
-  error,
-}) => (
-  <>
-    {error && (
-      <Errored componentName="PostsWidget" />
-    )}
-    {!error && !loadedState && (
-      <Loading />
-    )}
-    {loadedState && (
-      <PostsList posts={loadedState.posts} />
-    )}
-  </>
-), postsUrl);
+const PostsWidget = ({
+  initialData,
+}) => {
+  const { loadedData, loading, error } = useLoadedData(postsUrl());
+  return (
+    <>
+      {error && (
+        <Errored componentName="PostsWidget" />
+      )}
+      {loading && (
+        <Loading />
+      )}
+      {!loading && loadedData && (
+        <PostsList posts={loadedData.posts} />
+      )}
+    </>
+  );
+};
 ```
 
-It would be then used like this: `<PostsWidget id={} />`.
+It would be then used like this: `<PostsWidget initialData={{}} />`.
 
 In the code above, a lot of thing happen under the hood:
-  - `postsUrl` contains the route to the posts url.
-  - `id` is a prop you can pass to `loadableComponent`, that will be passes as
-a parameter to `postsUrl`. It will be useful if you want to parametrize the route
-with additional data (such as a page number, tag, or anything else).
-  - `loadedState` will be provided by `loadableComponent`, and will be `undefined`
+  - `postsUrl()` returns the route to the posts url (the route can be parametrize with additional data - such as a page number, a tag, or anything else).
+  - `loadedData` will be filled by `useLoadedData`, and will be `null`
 until the data are loaded. When they are, it will contain the server response.
 In this case, it will contain a `posts` field with an array of posts.
-  - `error` will also be provided by `loadableComponent`, and will be set only
+  - `error` will also be provided by `useLoadedData`, and will be set only
 if something wrong occurred when fetching the data.
   - `PostsList` is an hypothetical component rendering a list of posts.
 
 As you can see in the example, I used the generic `Loading` and `Errored` component
 to handle the cases where the data are loading or could not be fetched.
 
-Note that you may provide the component with some initial data, that will be replaced
-when the loading is done.
-For instance: `<PostsWidget id={} loadedState={{posts: [/* some data */]}}/>`
-would display the given data until properly loaded.
+Note that you may choose to provide the component with some initial data.
+For instance: `<PostsWidget id={} initialData={{posts: [/* some data */]}}/>`
 
 Again you can see a detailed usage in the actual code of `PostsWidget` :)
 

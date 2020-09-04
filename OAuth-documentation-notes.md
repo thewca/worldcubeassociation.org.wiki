@@ -2,7 +2,7 @@ This "documentation" assumes a lot of knowledge. If you have questions about how
 
 Known open source projects using WCA OAuth:
 
-- [fantasy.cubing.net](https://fantasy.cubing.net/) - GitHub: [coder13/fantasycubing](https://github.com/coder13/fantasycubing)
+- [letscube](https://www.letscube.net/) - GitHub: [coder13/letscube](https://github.com/coder13/letscube)
 - [birdflu.lar5.com](https://birdflu.lar5.com/) - GitHub: [larspetrus/Birdflu](https://github.com/larspetrus/Birdflu)
 - [cubingza.org](https://cubingza.org/) - GitHub: [AlphaSheep/CubingZA-Website](https://github.com/AlphaSheep/CubingZA-Website)
 - [live.cubing.net](https://live.cubing.net/) - GitHub: [cubing/ccm](https://github.com/cubing/ccm)

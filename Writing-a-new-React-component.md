@@ -1,7 +1,5 @@
 
-Note: this is currently a WIP linked to the frontpage redesign PR.
-
-This documentation is also very new, so you should feel free to suggest changes.
+This documentation is very new, so you should feel free to suggest changes.
 
 ## Preamble
 

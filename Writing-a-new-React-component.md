@@ -84,32 +84,21 @@ We recently switched to [Fomantic UI (FUI)](https://fomantic-ui.com/) (which you
 as our main framework, it has React bindings through the `semantic-ui-react` package.
 Documentation for all usable components is [here](https://react.semantic-ui.com/).
 
-We absolutely don't want to import the whole `semantic-ui-react` package when
-importing individual component, nor do we want to include the whole 1.6 MB
-(minified!) css file from FUI.
-Unfortunately, if you do something like
-`import { Button, Icon } from 'semantic-ui-react';`, this is what happens...
-The proper way to import the individual `Button` component as an ES module would be
-`import Button from 'semantic-ui-react/dist/es/elements/Button';`.
-Since this is a bit cumbersome we have aliases you can use for convenience,
-therefore the appropriate way to import both `Button` and `Icon` (and their style)
-would be:
-```javascript
-import Button from 'semantic/elements/Button';
-import 'semantic-css/button';
-import Icon from 'semantic/elements/Icon';
-import 'semantic-css/icon';
+Basically if you want to include some components from FUI you would do something like that:
 ```
+import {
+  Button, Card, Icon, List, Pagination,
+} from 'semantic-ui-react';
+```
+
+We don't import the whole FUI CSS by default.
+If you're using some components that were not already used by the website, make sure to edit our [global_style.js](https://github.com/thewca/worldcubeassociation.org/blob/0d0137379b5ce1a62e05f0a4dc390fef7aa8292e/WcaOnRails/app/webpacker/packs/global_styles.js) to include the CSS-es relevant to these components.
+If what you're using is extremely specific to the widget you're writing, you may consider only including the style in your widget's javascript file.
 
 If you want to write custom (S)CSS that would be active only when that component is used, you can create a custom (s)css file in the same folder of your component and import it. Webpack will automatically include the style when loading the pack containing your component (again, see the real `posts_widget` example :)).
 
 I won't go much more in details as the rest is just putting together React
 components, which is not the scope of that documentation.
-
-
-TODO: replicate the `semantic-ui-react` tree so that doing
-`import Button from 'semantic/Button'` would both import the component and the
-appropriate stylesheet(s).
 
 
 ## Loading data from the website
@@ -203,4 +192,4 @@ Again you can see a detailed usage in the actual code of `PostsWidget` :)
 
 ## Writing data to the website
 
-TODO: a similar `savable` HOC is under development.
+TODO: a similar `savable` hook is under development.

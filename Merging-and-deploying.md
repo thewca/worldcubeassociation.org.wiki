@@ -31,7 +31,7 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 
 # How to merge and deploy a PR to prod
 
-If you are a software team member, you can use <https://github.com/thewca/deploy> to deploy a simple code/content change to production. Note that this does not run migrations at the moment.
+If you are a software team member, you can use <https://github.com/thewca/deploy> to deploy a simple code/content change to production. Note that this does not run migrations at the moment. Otherwise, use the following steps:
 
 1. You can click the green merge button, but if you'd rather keep the commit history clean, you can also push via the command line and do a FF if you want.
 2. Deploy your code to the production server: `ssh cubing@worldcubeassociation.org worldcubeassociation.org/scripts/deploy.sh pull_latest rebuild_regs rebuild_rails`. (you can get the ssh password over on our [secrets doc](https://docs.google.com/document/d/1x2on0licYZPI2WoYFSgFi0pb59gA1YToh1PFcOLb4lY/), feel free to run `ssh-copy-id` so you can do passwordless SSH in the future. If this feels unnecessary to you, it is, please check out [issue #989](https://github.com/thewca/worldcubeassociation.org/issues/989)).

@@ -45,6 +45,7 @@ Concerning the people list returning only 25 entries, see the first of the point
 
 Learn more about:
 
+* [[Operating the website|Operating the website]]
 * [[Merging and deploying|Merging and deploying]]
 * [[Spinning up a new server|Spinning up a new server]]
 * [[The state of the website|The state of the website]]

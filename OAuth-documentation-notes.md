@@ -27,7 +27,7 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 
 ![Authorize button](http://i.imgur.com/p6r5peC.png)
 
-3) That should should take you to a url like `https://www.worldcubeassociation.org/oauth/authorize?client_id=...&redirect_uri=...&response_type=code&scope=>`, where you can approve the appliction ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L29-L35)):
+3) That should should take you to a url like `https://www.worldcubeassociation.org/oauth/authorize?client_id=...&redirect_uri=...&response_type=code&scope=...`, where you can approve the application ([see test code](https://github.com/cubing/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L29-L35)):
 
 ![Authorize popup](http://i.imgur.com/DskjdYp.png)
 

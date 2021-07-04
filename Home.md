@@ -1,4 +1,4 @@
-Welcome to the worldcubeassociation.org wiki!
+Welcome to the worldcubeassociation.org wiki!!
 
 This repository hosts the source code for <https://www.worldcubeassociation.org/>, and is maintained by the World Cube Association Software Team (WST for short).
 

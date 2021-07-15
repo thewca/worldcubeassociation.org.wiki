@@ -43,6 +43,7 @@ You can track the status of the existing translations on the [translations statu
 | Slovakian | Anton Mozola |
 | Slovenian | Jernej Omulec |
 | Spanish-European | Raúl Morales Hidalgo and Carlos Méndez García-Barroso | @moralsh and ? |
+| Swedish | Viktor Zenk |
 | Ukrainian | Roman Ostapenko | |
 | Vietnamese | Trung Vương Thiện | @trungams |
 

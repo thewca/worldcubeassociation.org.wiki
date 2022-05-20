@@ -18,59 +18,53 @@ out the dependencies and what to include when).
 Let's assume you want to write a new component to display the website posts,
 and you want to name it `PostsWidget`.
 
-The entry point for a new component must be in `app/webpacker/packs`, and I'd
-recommend putting the source code of this new component in its own folder, for
-instance in `app/webpacker/javascript/posts_widget`.
-The entry point should basically contains a single line importing the main file
-for the component:
-```javascript
-import '../javascript/posts_widget';
-```
+All of our components live under the aptly named folder `app/webpacker/components`.
+You are essentially free to write your code there as you please, but please consider the following as rule of thumb: If it's a simple component that resides within one file, just create it as `PostsWidget.js` and have fun. If it's a complex setup with multiple interacting files, create a folder `components/PostsWidget` and create an `index.js` and other `js` files in there.
 
-And the `index.js[x]` file should contain the main component you want to export,
-and declare itself to the WCA website:
+The `index.js[x]` file should contain the main component you want to export,
+and declare itself in a manner that would work for normal pure-JS projects (i.e. `export`ing the component you want to use in Rails):
 ```javascript
 import React from 'react';
 import { registerComponent } from '../wca/react-utils';
-const PostsWidget = ({
+function PostsWidget({
   msg,
-}) => (
-  <div>My message: {msg}</div>
-);
+}) {
+  return (
+    <div>My message: {msg}</div>
+  );
+}
 
-registerComponent(PostsWidget, 'PostsWidget');
+export default PostsWidget;
 ```
 
 ## Integrating the component to the website
 
-Now that we have a very basic component registered, we most likely want to include
+Now that we have a very basic component exported, we most likely want to include
 it in some page of the website.
 Once you've found a view where to include your component, you will have to:
   - tell the website you'll need the component
   - render the component somewhere
 
-There are application helpers for that:
-  - `add_to_packs("posts_widgets")` will tell the website to include the pack
-into the current page (we declare them individually because we don't want to
-include all our javascript by default!)
-  - `render_react_component` will let you emit a registered component.
+There is an application helper for that:
+  - `react_component` will let you emit a registered component.
 
 In our case, assuming we want to use the widget on the posts index page,
 the `app/views/posts/index.html.erb` file would look like this:
 ```erb
-<% add_to_packs("posts_widget") %>
 <div class="container">
-  <%= render_react_component("PostsWidget", id: "posts_widget", options: {
+  <%= react_component("PostsWidget", {
     msg: "Hello world!",
+  }, {
+    id: "posts_widget",
   }) %>
 </div>
 ```
 
-The only mandatory argument to `render_react_component` is the name of the component,
-the same name used in `registerComponent`.
-The other arguments are keyword arguments: `id` may be used to set a specific
-id on the `div` holding the component, and `options` may be used to provide
-a set of initial options to the component.
+The first mandatory argument to `render_react_component` is the name of the component,
+the same name used in the JS `export` (actually, there is a JavaScript `require` context running under the hood, so it's literally doing JS `require` with whatever name you pass it).
+The second argument is a keyword dict directly containing the properties you want to pass to the component.
+The third, optional argument is a keyword dict with other HTML options. For example, `id` may be used to set a specific
+id on the `div` holding the component.
 
 In our example we use it to set the `msg` property.
 

@@ -4,7 +4,7 @@ Before using `servers.sh`, you need to install and configure the AWS CLI. Instru
 
 There are 3 main subcommands for `servers.sh`:
 
-- `new` - Create a new production instance **that is not yet live**.
+- `new` - Create a new production instance **that is not yet live**. You should also pass an instance type and a keypair (eg. `./scripts/servers.sh new weak some-key-pair` or `./scripts/servers.sh new --staging weak some-key-pair`)
 - `passthetorch` - Switchover from the current production instance to the new one created by `new`.
 - `reap-servers` - Kill the old production server that is no longer being used after `passthetorch`.
 

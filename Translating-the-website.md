@@ -29,7 +29,7 @@ You can track the status of the existing translations on the [translations statu
 | Dutch | Ron van Bruchem, Heleen van der Ree |
 | Finnish | Timo Norrkniivilä |
 | French | Philippe Virouleau | @viroulep |
-| German | Laura Ohrndorf | @Laura-O |
+| German | Laura Ohrndorf, Annika Stein | @Laura-O @AnnikaStein |
 | Hungarian | Niki Placskó |
 | Indonesian | Hafizh Dary Faridhan Hudoyo | @HafizhHD |
 | Italian | Simone Cantarelli | @SimoneCantarelli |

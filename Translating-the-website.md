@@ -52,8 +52,8 @@ You can track the status of the existing translations on the [translations statu
 Some translations have already been started, here are the current works in progress we are aware of:
 
 | Language | Translator | GitHub Account |
-| Catalan | Ivan Ros | @Roco033 |
 | -------- | ---------- | -------------- |
+| Catalan | Ivan Ros | @Roco033 |
 
 ## General notes
 

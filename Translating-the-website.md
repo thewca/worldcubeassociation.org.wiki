@@ -21,10 +21,11 @@ You can track the status of the existing translations on the [translations statu
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
+| Catalan | Ivan Ros | @Roco033 |
 | Chinese-Simplified (zh-CN)| Baiqiang Dong | @Baiqiang |
 | Chinese-Traditional (zh-TW) | Rui-Jun Liu, Han Wu | @hanwu85 |
 | Croatian | Dominik Vidaković |
-| Czech | Kristýna Vaštová |
+| Czech | Kristýna Vaštová, Emma Beranová | @beranka |
 | Danish | Daniel Edgal |
 | Dutch | Ron van Bruchem, Heleen van der Ree |
 | Finnish | Timo Norrkniivilä |

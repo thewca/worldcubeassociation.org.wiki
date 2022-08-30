@@ -185,3 +185,14 @@ Again you can see a detailed usage in the actual code of `PostsWidget` :)
 ## Writing data to the website
 
 TODO: a similar `savable` hook is under development.
+
+## I18n
+
+Use the `I18n.t` function in place of `t` in Ruby. 
+This needs to be imported from `i18n`, which is often `import I18n from '../../lib/i18n', although you may need to play with the path.
+
+If the translation contains HTML, you can use the `I18nHTMLTranslate` component, which sanatizes first.
+
+### Missing Translation
+If you see '[missing "*" translation]', you may need to add the specific path you want to use to 'WcaOnRails/config/i18n.yml'.
+

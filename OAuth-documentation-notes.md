@@ -55,6 +55,9 @@ You need to set the following parameters correctly on the POST body:
 | client_secret | string | The client_secret in your oauth app                                 |
 | redirect_uri  | string | redirect uri                                                        |
 
+If everything works, you will return a json
+
+![image](https://user-images.githubusercontent.com/31311826/187841927-9d3d5517-4c22-4f55-a648-5683f1108b7e.png)
 
 NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 

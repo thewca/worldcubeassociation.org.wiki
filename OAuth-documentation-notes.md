@@ -55,11 +55,11 @@ You need to set the following parameters correctly on the POST body:
 | client_secret | string | The client_secret in your oauth app                                 |
 | redirect_uri  | string | redirect uri                                                        |
 
-If everything works, you will return a json
+NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
+
+If everything works, a json will be returned
 
 ![image](https://user-images.githubusercontent.com/31311826/187841927-9d3d5517-4c22-4f55-a648-5683f1108b7e.png)
-
-NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 
 6) Lastly, try hitting the `/me` route with your new access token! ([see test code](https://github.com/thewca/worldcubeassociation.org/blob/194bf02f53b259074077f81bbdf382416e439453/WcaOnRails/spec/requests/oauth/oauth_spec.rb#L76))
 

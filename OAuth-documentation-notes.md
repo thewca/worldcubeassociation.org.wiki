@@ -41,6 +41,18 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 ~ @kaladin> curl -X POST -F grant_type=authorization_code -F client_id=<APPLICATION_ID> -F client_secret=<SECRET> -F code=<CODE> -F redirect_uri=urn:ietf:wg:oauth:2.0:oob https://www.worldcubeassociation.org/oauth/token
 {"access_token":"<ACCESS_TOKEN>","token_type":"bearer","expires_in":7200,"scope":"public","created_at":1458343262}~ @kaladin> 
 ```
+This is actually a `POST` request with the URI `https://www.worldcubeassociation.org/oauth/token`
+
+You need to set the following parameters correctly on the POST body:
+
+| parameter | type | description |
+| --------- | ---- | ----------- |
+| grant_type    | string | The token type of the request, in this case is `authorization_code` |
+| code          | string | The oauth code you just obtained                                    |
+| client_id     | string | The client_id in your oauth app                                     |
+| client_secret | string | The client_secret in your oauth app                                 |
+| redirect_uri  | string | redirect uri                                                        |
+
 
 NOTE: Surprising as it may seem, you *do* need to include redirect_uri!
 

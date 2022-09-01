@@ -41,7 +41,9 @@ NOTE: This is just a writeup of the very simple "can authenticate with grant_typ
 ~ @kaladin> curl -X POST -F grant_type=authorization_code -F client_id=<APPLICATION_ID> -F client_secret=<SECRET> -F code=<CODE> -F redirect_uri=urn:ietf:wg:oauth:2.0:oob https://www.worldcubeassociation.org/oauth/token
 {"access_token":"<ACCESS_TOKEN>","token_type":"bearer","expires_in":7200,"scope":"public","created_at":1458343262}~ @kaladin> 
 ```
-This is actually a `POST` request with the URI `https://www.worldcubeassociation.org/oauth/token`
+This is actually a `POST` request.
+
+API URL: `https://www.worldcubeassociation.org/oauth/token`
 
 You need to set the following parameters correctly on the POST body:
 

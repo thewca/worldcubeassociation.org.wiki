@@ -154,13 +154,13 @@ In Jonatan's application such keys are detected and it will automatically enforc
 
 ## "Internationalize"
 
-"[Internationalize](http://internationalize.herokuapp.com/)" is a small application written by Jonatan to help through the translation of the website locale file.
+"[Internationalize](https://internationalize.jonatanklosko.com/)" is a small application written by Jonatan to help through the translation of the website locale file.
 
 Here is a small tutorial/walk-through for the features you will most likely use.
 
 ### Getting started
 
-Go on the [website](http://internationalize.herokuapp.com/) of the application and sign up there.
+Go on the [website](https://internationalize.jonatanklosko.com/) of the application and sign up there.
 
 When signed in, you should be able to create a new translation by clicking on "New translation":
 

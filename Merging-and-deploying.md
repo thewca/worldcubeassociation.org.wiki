@@ -45,3 +45,7 @@ Otherwise, use the following steps:
 4. Run chef if necessary (basically, whenever you change something in the `chef/` directory. If you don't know what this is all about, then you probably don't need to run chef!), with the following command on our production server: `chef-solo --legacy-mode --config "/etc/chef/solo.rb" -o 'role[wca]' -l debug -L /tmp/chef-debug.log`. The `-l` and `-L` options are for debugging, it might be nice to have a log of what happened in case it didn't do what we expected.
 5. Reset cache if necessary. Most changes don't require this. `RAILS_ENV=production bin/rake tmp:cache:clear`
 6. Depending on the nature of this change, send an email to the relevant parties. Always cc software@ when emailing other teams. **In particular, the Board would like to be notified of all non trivial UI changes.**
+
+# SSH to production
+
+After introducing an IAC, the ssh pattern changed a bit. The first thing you need to do is getting the elastic IP associated with the production instance. You can check [running instances]((https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances:instanceState=running)) and select the prod one. Get the elastic IP associated with the server (this is likely to be a 1 time step), then you can ssh using `ssh cubing@12.345.678.900`, where 12.345.678.900 is the elastic IP.

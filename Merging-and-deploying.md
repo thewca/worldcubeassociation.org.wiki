@@ -48,4 +48,4 @@ Otherwise, use the following steps:
 
 # SSH to production
 
-After introducing an IAC, the ssh pattern changed a bit. The first thing you need to do is getting the elastic IP associated with the production instance. You can check [running instances]((https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances:instanceState=running)) and select the prod one. Get the elastic IP associated with the server (this is likely to be a 1 time step), then you can ssh using `ssh cubing@12.345.678.900`, where 12.345.678.900 is the elastic IP.
+After introducing an IAC, the ssh pattern changed a bit. The first thing you need to do is getting the elastic IP associated with the production instance. You can check [running instances]((https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances:instanceState=running)) and select the prod one. Get the elastic IP associated with the server (this is likely to be a 1 time step), then you can ssh using `ssh cubing@x.x.x.x`, where x.x.x.x is the elastic IP.

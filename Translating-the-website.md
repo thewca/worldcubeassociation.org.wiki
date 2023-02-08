@@ -21,7 +21,7 @@ You can track the status of the existing translations on the [translations statu
 
 | Language | Translator | GitHub Account |
 | -------- | ---------- | -------------- |
-| Chinese-Simplified (zh-CN)| Baiqiang Dong | @Baiqiang @PikAsriel |
+| Chinese-Simplified (zh-CN)| Baiqiang Dong, Lee Yiu Sing | @Baiqiang @PikAsriel |
 | Chinese-Traditional (zh-TW) | Rui-Jun Liu, Han Wu | @hanwu85 |
 | Croatian | Dominik Vidaković |
 | Czech | Kristýna Vaštová, Emma Beranová | @beranka |

@@ -12,7 +12,7 @@ These cache full or partial HTML requests or json objects using the built in Rai
 
 ## /competitions
 - public wcif: json is cached for 5 minutes
-- by_person: html fragment, no expiration date set
+- by_person: HTML fragment, no expiration date set
 
 ## /persons
 - _results_by_event: HTML fragment, no expiration date set

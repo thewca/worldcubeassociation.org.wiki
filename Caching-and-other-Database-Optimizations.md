@@ -18,7 +18,7 @@ These cache full or partial HTML requests or json objects using the built in Rai
 - _results_by_event: HTML fragment, no expiration date set
 
 ## /registrations
-- index_html: HTML fragment, no expiration date set
+- index_html: HTML fragment, no expiration date set. This works by using "users updated last" as part of the cache key
 
 # Model Caches
 

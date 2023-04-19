@@ -25,7 +25,7 @@ The only time you should merge up someone else's PR is if it's a PR from someone
 1. `ssh cubing@staging.worldcubeassociation.org`
 2. `cd worldcubeassociation.org`
 2. `git remote add GITUSERNAME https://github.com/GITUSERNAME/worldcubeassociation.org.git`
-3. `git fetch GITUSERNAME && git checkout GITUSERNAME/BRANCHNAME`
+3. `git fetch GITUSERNAME && git switch GITUSERNAME/BRANCHNAME`
 4. `scripts/deploy.sh rebuild_rails`
    - See instructions below for if you're deploying something that isn't just a Rails code change (such as migrations, chef, regulations, etc...)
 

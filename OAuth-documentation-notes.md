@@ -12,6 +12,7 @@ Known open source projects using WCA OAuth:
 - [WCA Live](https://live.worldcubeassociation.org) - GitHub: [thewca/wca-live](https://github.com/thewca/wca-live)
 - [Delegate Dashboard](https://delegate-dashboard.netlify.app/) - GitHub: [coder13/delegateDashboard](https://coder13/delegateDashboard)
 - [Groupifier](https://groupifier.jonatanklosko.com/) - GitHub: [jonatanklosko/groupifier](https://jonatanklosko/groupifier)
+- [Badgifier](https://dallasmcneil.com/projects/badgifier/) 
 
 ## Staging OAuth Application 
 

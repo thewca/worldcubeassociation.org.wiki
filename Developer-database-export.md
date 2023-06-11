@@ -2,7 +2,7 @@
 
 We maintain two database exports:
 
-1. The well known public database export: https://www.worldcubeassociation.org/results/misc/export.html
+1. The well known public database export: https://www.worldcubeassociation.org/export/results
 2. The not so well known developer database export: https://www.worldcubeassociation.org/wst/wca-developer-database-dump.zip
 
 The "public database export" is used by tons of software, and is great if you want to run statistics against all the results ever achieved in competition. We try not to change it, and consequently it does not have some of the new interesting data that we've started tracking our database over the years.

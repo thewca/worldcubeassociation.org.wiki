@@ -1,3 +1,16 @@
+## Current - AWS Backups
+
+Backups are stored in S3 as versions of the `cubing.sql` file. 
+
+QUICK LINK: https://s3.console.aws.amazon.com/s3/object/wca-backups?region=us-west-2&prefix=latest%2Fwca_db%2Fcubing.sql&tab=versions
+1. Navigate to AWS console
+2. S3 -> Buckets -> wca-backups -> latest
+3. Toggle "Show versions" to see a version history, and download the one you need
+4. Bear in mind that you can just grep this file for basic data - you don't always need to load it into a SQL client
+
+
+## Deprecated - tarsnap backups:
+
 We backup the production database to tarsnap weekly.
 
 The easiest way to get to them is by sshing to the production server and running:

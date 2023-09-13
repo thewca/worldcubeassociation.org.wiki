@@ -1,7 +1,6 @@
 The contents of the Wiki has moved to the [docs.worldcubeassociation.org](https://docs.worldcubeassociation.org/). This website features:
 * A search function!
 * Up to date and more comprehensive documentation
-* Dark mode
 
 There is a lot to document, though - so [contributions are welcome](https://github.com/thewca/web-dev-docs)
 
